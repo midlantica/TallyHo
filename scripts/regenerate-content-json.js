@@ -69,6 +69,13 @@ function processMarkdownFiles(contentDir, outputFile) {
           body: parsed.content || '',
         })
       } else {
+        // Extract image from frontmatter or from first ![alt](src) in body
+        let image = parsed.data.image || ''
+        if (!image) {
+          const imgMatch = parsed.content.match(/!\[.*?\]\((.*?)\)/)
+          if (imgMatch) image = imgMatch[1]
+        }
+
         files.push({
           _path: `/${contentType}/${slug}`,
           title:
@@ -76,6 +83,7 @@ function processMarkdownFiles(contentDir, outputFile) {
           grift:
             parsed.data.grift || parsed.data.title || slug.replace(/-/g, ' '),
           decode: parsed.data.decode || '',
+          image: image || '',
           body: parsed.content || '',
         })
       }

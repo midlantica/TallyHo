@@ -1,16 +1,42 @@
 [
   {
+    "_path": "/memes/alan-carr",
+    "title": "Alan Carr",
+    "grift": "Alan Carr",
+    "decode": "",
+    "image": "/memes/british/alan-carr.webp",
+    "body": "\n![Alan Carr, chatty man of comedy](/memes/british/alan-carr.webp)\n\nThe Chatty Man himself. Alan Carr's cackle is the sound of pure joy.\n"
+  },
+  {
     "_path": "/memes/basil-fawlty",
     "title": "Basil Fawlty",
     "grift": "Basil Fawlty",
     "decode": "",
+    "image": "/memes/british/basil-fawlty.webp",
     "body": "\n![Basil Fawlty in a state of barely contained exasperation at the front desk of Fawlty Towers](/memes/british/basil-fawlty.webp)\n\nBasil Fawlty — the man who should not be running a hotel, but somehow is.\n"
+  },
+  {
+    "_path": "/memes/bill-bailey",
+    "title": "Bill Bailey",
+    "grift": "Bill Bailey",
+    "decode": "",
+    "image": "/memes/british/bill-bailey.webp",
+    "body": "\n![Bill Bailey, musical comedian](/memes/british/bill-bailey.webp)\n\nPart troll, part genius. Bill Bailey's musical comedy is unlike anything else on earth.\n"
+  },
+  {
+    "_path": "/memes/billy-connolly",
+    "title": "Billy Connolly",
+    "grift": "Billy Connolly",
+    "decode": "",
+    "image": "/memes/british/billy-connolly.webp",
+    "body": "\n![Billy Connolly, the Big Yin](/memes/british/billy-connolly.webp)\n\nThe Big Yin. Scotland's greatest export. A storyteller who could make a trip to the shops sound like an epic.\n"
   },
   {
     "_path": "/memes/black-knight",
     "title": "Tis But a Scratch",
     "grift": "Tis But a Scratch",
     "decode": "",
+    "image": "/memes/british/black-knight.webp",
     "body": "\n![The Black Knight from Monty Python and the Holy Grail, defiantly armless](/memes/british/black-knight.webp)\n\n\"Tis but a scratch!\" — The Black Knight, Monty Python and the Holy Grail.\n"
   },
   {
@@ -18,6 +44,7 @@
     "title": "Cunning Plan",
     "grift": "Cunning Plan",
     "decode": "",
+    "image": "/memes/british/blackadder-cunning-plan.webp",
     "body": "\n![Baldrick presenting one of his famously terrible cunning plans to a sceptical Blackadder](/memes/british/blackadder-cunning-plan.webp)\n\n\"I have a cunning plan.\" — Baldrick. It was never a good plan.\n"
   },
   {
@@ -25,6 +52,7 @@
     "title": "The British Queue",
     "grift": "The British Queue",
     "decode": "",
+    "image": "/memes/british/british-queue.webp",
     "body": "\n![A perfectly orderly British queue stretching into the distance, everyone patiently waiting their turn](/memes/british/british-queue.webp)\n\nThe British queue — a moral framework disguised as a line.\n"
   },
   {
@@ -32,13 +60,23 @@
     "title": "British Tea",
     "grift": "British Tea",
     "decode": "",
+    "image": "/memes/british/british-tea.webp",
     "body": "\n![A perfectly brewed cup of British tea, the answer to all of life's problems](/memes/british/british-tea.webp)\n\nThe British solution to every problem: a nice cup of tea.\n"
+  },
+  {
+    "_path": "/memes/dawn-french",
+    "title": "Dawn French",
+    "grift": "Dawn French",
+    "decode": "",
+    "image": "/memes/british/dawn-french.webp",
+    "body": "\n![Dawn French, comedian and actress](/memes/british/dawn-french.webp)\n\nThe Vicar of Dibley, French & Saunders, and a laugh that could shake the walls. Dawn French is a legend.\n"
   },
   {
     "_path": "/memes/dead-parrot",
     "title": "Dead Parrot",
     "grift": "Dead Parrot",
     "decode": "",
+    "image": "/memes/british/dead-parrot.webp",
     "body": "\n![The Dead Parrot sketch — a customer attempts to return a very dead Norwegian Blue parrot to a pet shop](/memes/british/dead-parrot.webp)\n\nThe Dead Parrot sketch — Monty Python's Flying Circus. \"This parrot is no more!\"\n"
   },
   {
@@ -46,27 +84,319 @@
     "title": "Lovely Jubbly",
     "grift": "Lovely Jubbly",
     "decode": "",
+    "image": "/memes/british/del-boy.webp",
     "body": "\n![Del Boy Trotter in his sheepskin coat, giving a thumbs up with characteristic optimism](/memes/british/del-boy.webp)\n\n\"Lovely jubbly!\" — Del Boy Trotter, Only Fools and Horses.\n"
+  },
+  {
+    "_path": "/memes/eddie-izzard",
+    "title": "Eddie Izzard",
+    "grift": "Eddie Izzard",
+    "decode": "",
+    "image": "/memes/british/eddie-izzard.webp",
+    "body": "\n![Eddie Izzard performing stand-up](/memes/british/eddie-izzard.webp)\n\nSurreal, brilliant, unstoppable. Eddie Izzard's rambling genius takes you from the Romans to jam in under a minute.\n"
+  },
+  {
+    "_path": "/memes/eric-idle",
+    "title": "Eric Idle",
+    "grift": "Eric Idle",
+    "decode": "",
+    "image": "/memes/british/eric-idle.webp",
+    "body": "\n![Eric Idle, Monty Python member and songwriter](/memes/british/eric-idle.webp)\n\nAlways look on the bright side of life. Eric Idle proved that even crucifixion can be funny.\n"
+  },
+  {
+    "_path": "/memes/frankie-boyle",
+    "title": "Frankie Boyle",
+    "grift": "Frankie Boyle",
+    "decode": "",
+    "image": "/memes/british/frankie-boyle.webp",
+    "body": "\n![Frankie Boyle, Scotland's darkest comedian](/memes/british/frankie-boyle.webp)\n\nScotland's most dangerous export. Frankie Boyle goes where no other comedian dares.\n"
+  },
+  {
+    "_path": "/memes/frankie-howerd",
+    "title": "Frankie Howerd",
+    "grift": "Frankie Howerd",
+    "decode": "",
+    "image": "/memes/british/frankie-howerd.webp",
+    "body": "\n![Frankie Howerd raising an eyebrow](/memes/british/frankie-howerd.webp)\n\nTitter ye not! Frankie Howerd turned innuendo into high art with a single raised eyebrow.\n"
+  },
+  {
+    "_path": "/memes/fry-and-laurie",
+    "title": "Fry and Laurie",
+    "grift": "Fry and Laurie",
+    "decode": "",
+    "image": "/memes/british/fry-and-laurie.webp",
+    "body": "\n![Stephen Fry and Hugh Laurie](/memes/british/fry-and-laurie.webp)\n\nA Bit of Fry and Laurie. Two of the most gifted comic minds of their generation, together at last.\n"
+  },
+  {
+    "_path": "/memes/greg-davies",
+    "title": "Greg Davies",
+    "grift": "Greg Davies",
+    "decode": "",
+    "image": "/memes/british/greg-davies.webp",
+    "body": "\n![Greg Davies, towering comedian and actor](/memes/british/greg-davies.webp)\n\nSix foot eight of barely contained chaos. Greg Davies turns his own embarrassments into comedy gold.\n"
+  },
+  {
+    "_path": "/memes/harry-hill",
+    "title": "Harry Hill",
+    "grift": "Harry Hill",
+    "decode": "",
+    "image": "/memes/british/harry-hill.webp",
+    "body": "\n![Harry Hill in his enormous collar](/memes/british/harry-hill.webp)\n\nYou've been in a fight! Harry Hill's absurdist chaos and enormous collar are comedy perfection.\n"
+  },
+  {
+    "_path": "/memes/james-acaster",
+    "title": "James Acaster",
+    "grift": "James Acaster",
+    "decode": "",
+    "image": "/memes/british/james-acaster.webp",
+    "body": "\n![James Acaster, critically acclaimed stand-up](/memes/british/james-acaster.webp)\n\nQuite. James Acaster's Repertoire is one of the greatest stand-up achievements of the modern era.\n"
+  },
+  {
+    "_path": "/memes/jennifer-saunders",
+    "title": "Jennifer Saunders",
+    "grift": "Jennifer Saunders",
+    "decode": "",
+    "image": "/memes/british/jennifer-saunders.webp",
+    "body": "\n![Jennifer Saunders, creator of Absolutely Fabulous](/memes/british/jennifer-saunders.webp)\n\nAbsolutely fabulous, darling. Jennifer Saunders gave us Ab Fab and a comedy partnership for the ages.\n"
+  },
+  {
+    "_path": "/memes/jimmy-carr",
+    "title": "Jimmy Carr",
+    "grift": "Jimmy Carr",
+    "decode": "",
+    "image": "/memes/british/jimmy-carr.webp",
+    "body": "\n![Jimmy Carr delivering a one-liner](/memes/british/jimmy-carr.webp)\n\nThe sharpest one-liner merchant in the business. Jimmy Carr's laugh is almost as famous as his jokes.\n"
+  },
+  {
+    "_path": "/memes/john-bishop",
+    "title": "John Bishop",
+    "grift": "John Bishop",
+    "decode": "",
+    "image": "/memes/british/john-bishop.webp",
+    "body": "\n![John Bishop, Scouse storyteller](/memes/british/john-bishop.webp)\n\nFrom Merseyside to the world's biggest stages. John Bishop's stories make you feel like you were there.\n"
+  },
+  {
+    "_path": "/memes/john-cleese",
+    "title": "John Cleese",
+    "grift": "John Cleese",
+    "decode": "",
+    "image": "/memes/british/john-cleese.webp",
+    "body": "\n![John Cleese, Monty Python and Fawlty Towers legend](/memes/british/john-cleese.webp)\n\nDon't mention the war. John Cleese gave us Basil Fawlty, the Ministry of Silly Walks, and a lifetime of laughter.\n"
+  },
+  {
+    "_path": "/memes/league-of-gentlemen",
+    "title": "The League of Gentlemen",
+    "grift": "The League of Gentlemen",
+    "decode": "",
+    "image": "/memes/british/league-of-gentlemen.webp",
+    "body": "\n![The League of Gentlemen title card](/memes/british/league-of-gentlemen.webp)\n\nThis is a local shop for local people. The League of Gentlemen made darkness deliriously funny.\n"
+  },
+  {
+    "_path": "/memes/lee-evans",
+    "title": "Lee Evans",
+    "grift": "Lee Evans",
+    "decode": "",
+    "image": "/memes/british/lee-evans.webp",
+    "body": "\n![Lee Evans in full physical comedy flow](/memes/british/lee-evans.webp)\n\nThe human dynamo. Lee Evans sweated through more suits than any other comedian in history.\n"
+  },
+  {
+    "_path": "/memes/little-britain",
+    "title": "Little Britain",
+    "grift": "Little Britain",
+    "decode": "",
+    "image": "/memes/british/little-britain.webp",
+    "body": "\n![Little Britain logo](/memes/british/little-britain.webp)\n\nBritain, Britain, Britain. Matt Lucas and David Walliams created a gallery of unforgettable grotesques.\n"
+  },
+  {
+    "_path": "/memes/michael-mcintyre",
+    "title": "Michael McIntyre",
+    "grift": "Michael McIntyre",
+    "decode": "",
+    "image": "/memes/british/michael-mcintyre.webp",
+    "body": "\n![Michael McIntyre on stage](/memes/british/michael-mcintyre.webp)\n\nThe man who turned observational comedy into arena-filling spectacle. Nobody does everyday life funnier.\n"
+  },
+  {
+    "_path": "/memes/micky-flanagan",
+    "title": "Micky Flanagan",
+    "grift": "Micky Flanagan",
+    "decode": "",
+    "image": "/memes/british/micky-flanagan.webp",
+    "body": "\n![Micky Flanagan, cheeky Cockney comedian](/memes/british/micky-flanagan.webp)\n\nOut out! Micky Flanagan's Cockney charm and razor-sharp observations make him one of Britain's finest.\n"
+  },
+  {
+    "_path": "/memes/mighty-boosh",
+    "title": "The Mighty Boosh",
+    "grift": "The Mighty Boosh",
+    "decode": "",
+    "image": "/memes/british/mighty-boosh.webp",
+    "body": "\n![Noel Fielding and Julian Barratt of The Mighty Boosh](/memes/british/mighty-boosh.webp)\n\nCrikey! The Mighty Boosh took surreal comedy to places no one had dared go before.\n"
   },
   {
     "_path": "/memes/ministry-of-silly-walks",
     "title": "Ministry of Silly Walks",
     "grift": "Ministry of Silly Walks",
     "decode": "",
+    "image": "/memes/british/ministry-of-silly-walks.webp",
     "body": "\n![John Cleese performing his iconic Ministry of Silly Walks routine](/memes/british/ministry-of-silly-walks.webp)\n\nJohn Cleese's Ministry of Silly Walks — the greatest use of a government budget in history.\n"
+  },
+  {
+    "_path": "/memes/mitchell-and-webb",
+    "title": "Mitchell and Webb",
+    "grift": "Mitchell and Webb",
+    "decode": "",
+    "image": "/memes/british/mitchell-and-webb.webp",
+    "body": "\n![David Mitchell and Robert Webb](/memes/british/mitchell-and-webb.webp)\n\nAre we the baddies? David Mitchell and Robert Webb brought Peep Show and a thousand brilliant sketches.\n"
+  },
+  {
+    "_path": "/memes/monty-python",
+    "title": "Monty Python",
+    "grift": "Monty Python",
+    "decode": "",
+    "image": "/memes/british/monty-python.webp",
+    "body": "\n![The six members of Monty Python](/memes/british/monty-python.webp)\n\nNobody expects the Spanish Inquisition — or the sheer genius of six men who changed comedy forever.\n"
+  },
+  {
+    "_path": "/memes/morecambe-and-wise",
+    "title": "Morecambe and Wise",
+    "grift": "Morecambe and Wise",
+    "decode": "",
+    "image": "/memes/british/morecambe-and-wise.webp",
+    "body": "\n![Eric Morecambe and Ernie Wise](/memes/british/morecambe-and-wise.webp)\n\nBritain's best-loved double act. Their Christmas specials were watched by half the country.\n"
   },
   {
     "_path": "/memes/mr-bean",
     "title": "Mr. Bean",
     "grift": "Mr. Bean",
     "decode": "",
+    "image": "/memes/british/mr-bean.webp",
     "body": "\n![Mr. Bean pulling one of his trademark expressions of bewildered self-satisfaction](/memes/british/mr-bean.webp)\n\nMr. Bean — proof that you don't need words to be the funniest man alive.\n"
+  },
+  {
+    "_path": "/memes/peter-cook",
+    "title": "Peter Cook",
+    "grift": "Peter Cook",
+    "decode": "",
+    "image": "/memes/british/peter-cook.webp",
+    "body": "\n![Peter Cook, the godfather of British satire](/memes/british/peter-cook.webp)\n\nThe man who invented modern British comedy. Even his throwaway lines were masterpieces.\n"
+  },
+  {
+    "_path": "/memes/peter-kay",
+    "title": "Peter Kay",
+    "grift": "Peter Kay",
+    "decode": "",
+    "image": "/memes/british/peter-kay.webp",
+    "body": "\n![Peter Kay, northern comedy legend](/memes/british/peter-kay.webp)\n\nGarlic bread? Peter Kay turned northern nostalgia into the most beloved comedy of his generation.\n"
+  },
+  {
+    "_path": "/memes/richard-ayoade",
+    "title": "Richard Ayoade",
+    "grift": "Richard Ayoade",
+    "decode": "",
+    "image": "/memes/british/richard-ayoade.webp",
+    "body": "\n![Richard Ayoade, deadpan comedian and director](/memes/british/richard-ayoade.webp)\n\nMoss from The IT Crowd. A director of genius. Richard Ayoade's deadpan is so dry it could start fires.\n"
+  },
+  {
+    "_path": "/memes/ricky-gervais",
+    "title": "Ricky Gervais",
+    "grift": "Ricky Gervais",
+    "decode": "",
+    "image": "/memes/british/ricky-gervais.webp",
+    "body": "\n![Ricky Gervais, creator of The Office](/memes/british/ricky-gervais.webp)\n\nHe made cringe comedy a global phenomenon. The Office changed television. David Brent changed everything.\n"
+  },
+  {
+    "_path": "/memes/romesh-ranganathan",
+    "title": "Romesh Ranganathan",
+    "grift": "Romesh Ranganathan",
+    "decode": "",
+    "image": "/memes/british/romesh-ranganathan.webp",
+    "body": "\n![Romesh Ranganathan, deadpan master](/memes/british/romesh-ranganathan.webp)\n\nThe most gloriously miserable man in comedy. Romesh Ranganathan's deadpan is a national treasure.\n"
+  },
+  {
+    "_path": "/memes/rowan-atkinson",
+    "title": "Rowan Atkinson",
+    "grift": "Rowan Atkinson",
+    "decode": "",
+    "image": "/memes/british/rowan-atkinson.webp",
+    "body": "\n![Rowan Atkinson, the man behind Mr. Bean and Blackadder](/memes/british/rowan-atkinson.webp)\n\nFrom Blackadder's cunning plans to Mr. Bean's silent chaos — Rowan Atkinson is a national treasure.\n"
+  },
+  {
+    "_path": "/memes/russell-howard",
+    "title": "Russell Howard",
+    "grift": "Russell Howard",
+    "decode": "",
+    "image": "/memes/british/russell-howard.webp",
+    "body": "\n![Russell Howard, energetic and optimistic comedian](/memes/british/russell-howard.webp)\n\nGood news! Russell Howard's infectious energy and optimism make the world seem slightly less terrible.\n"
+  },
+  {
+    "_path": "/memes/sacha-baron-cohen",
+    "title": "Sacha Baron Cohen",
+    "grift": "Sacha Baron Cohen",
+    "decode": "",
+    "image": "/memes/british/sacha-baron-cohen.webp",
+    "body": "\n![Sacha Baron Cohen in character](/memes/british/sacha-baron-cohen.webp)\n\nBorat. Ali G. Bruno. Sacha Baron Cohen holds a mirror up to society and makes it squirm with laughter.\n"
+  },
+  {
+    "_path": "/memes/sarah-millican",
+    "title": "Sarah Millican",
+    "grift": "Sarah Millican",
+    "decode": "",
+    "image": "/memes/british/sarah-millican.webp",
+    "body": "\n![Sarah Millican, warm and wickedly funny](/memes/british/sarah-millican.webp)\n\nWarm, filthy, and utterly brilliant. Sarah Millican makes the personal universal and the universal hilarious.\n"
   },
   {
     "_path": "/memes/spanish-inquisition",
     "title": "Nobody Expects",
     "grift": "Nobody Expects",
     "decode": "",
+    "image": "/memes/british/spanish-inquisition.webp",
     "body": "\n![The Spanish Inquisition bursting through a door in Monty Python's Flying Circus](/memes/british/spanish-inquisition.webp)\n\nNobody expects the Spanish Inquisition! Our chief weapon is surprise.\n"
+  },
+  {
+    "_path": "/memes/stephen-fry",
+    "title": "Stephen Fry",
+    "grift": "Stephen Fry",
+    "decode": "",
+    "image": "/memes/british/stephen-fry.webp",
+    "body": "\n![Stephen Fry, national treasure](/memes/british/stephen-fry.webp)\n\nA polymath, a wit, a national treasure. Stephen Fry makes intelligence feel like the greatest gift.\n"
+  },
+  {
+    "_path": "/memes/steve-coogan",
+    "title": "Steve Coogan",
+    "grift": "Steve Coogan",
+    "decode": "",
+    "image": "/memes/british/steve-coogan.webp",
+    "body": "\n![Steve Coogan, creator of Alan Partridge](/memes/british/steve-coogan.webp)\n\nA-ha! Steve Coogan's Alan Partridge is one of the greatest comic creations in British television history.\n"
+  },
+  {
+    "_path": "/memes/stewart-lee",
+    "title": "Stewart Lee",
+    "grift": "Stewart Lee",
+    "decode": "",
+    "image": "/memes/british/stewart-lee.webp",
+    "body": "\n![Stewart Lee performing his meticulous stand-up](/memes/british/stewart-lee.webp)\n\nThe comedian's comedian. Stewart Lee deconstructs the very act of telling jokes until it becomes art.\n"
+  },
+  {
+    "_path": "/memes/tommy-cooper",
+    "title": "Tommy Cooper",
+    "grift": "Tommy Cooper",
+    "decode": "",
+    "image": "/memes/british/tommy-cooper.webp",
+    "body": "\n![Tommy Cooper in his iconic fez](/memes/british/tommy-cooper.webp)\n\nJust like that. The fez, the failed tricks, the unstoppable laughter — Tommy Cooper was magic.\n"
+  },
+  {
+    "_path": "/memes/two-ronnies",
+    "title": "The Two Ronnies",
+    "grift": "The Two Ronnies",
+    "decode": "",
+    "image": "/memes/british/two-ronnies.webp",
+    "body": "\n![Ronnie Barker and Ronnie Corbett](/memes/british/two-ronnies.webp)\n\nFork handles or four candles? The Two Ronnies made wordplay an art form.\n"
+  },
+  {
+    "_path": "/memes/vic-and-bob",
+    "title": "Vic and Bob",
+    "grift": "Vic and Bob",
+    "decode": "",
+    "image": "/memes/british/vic-and-bob.webp",
+    "body": "\n![Vic Reeves and Bob Mortimer](/memes/british/vic-and-bob.webp)\n\nYou wouldn't let it lie. Vic and Bob's surreal absurdity rewired what British comedy could be.\n"
   }
 ]
