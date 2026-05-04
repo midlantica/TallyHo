@@ -98,10 +98,12 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
 
   // ── 3. Build slot sequence ───────────────────────────────────────────────
   // We want roughly equal visual weight: 1 memeRow ≈ 1 quote in terms of
-  // vertical space. Target ratio: 1 memeRow per 2 quotes (classic magazine feel).
-  // But respect actual counts — don't invent slots we can't fill.
+  // vertical space. Target ratio: max 2 quotes per memeRow (classic magazine feel).
+  // Cap quotes so they never overwhelm memeRows — excess quotes go to overflow drain.
   const totalMemeRows   = Math.ceil(pairPool.length / 2)
-  const totalQuoteSlots = q.length
+  // Cap: at most 2 quotes per memeRow in the main pass to prevent bunching
+  const cappedQuoteSlots = Math.min(q.length, totalMemeRows * 2)
+  const totalQuoteSlots = cappedQuoteSlots
 
   const slots = buildBalancedSlots(totalQuoteSlots, totalMemeRows, rng)
 
