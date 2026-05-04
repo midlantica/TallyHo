@@ -10,7 +10,7 @@
       />
       <!-- Tokenized input with pills -->
       <div
-        class="font-100 ring-theme-border-hover/40 focus-within:ring-theme-accent w-full rounded-[20px] bg-(--color-search-bg) px-9 py-[0.2rem] text-[1.02rem] leading-none tracking-wider ring-1 transition-all duration-200 outline-none focus-within:bg-(--color-search-bg) focus-within:ring-1 sm:text-[0.935rem]"
+        class="font-100 ring-theme-border-subtle focus-within:ring-theme-border-subtle w-full rounded-[20px] bg-(--color-search-bg) px-9 py-[0.2rem] text-[1.02rem] leading-none tracking-wider ring-1 transition-all duration-200 outline-none focus-within:bg-(--color-search-bg) focus-within:ring-1 sm:text-[0.935rem]"
         :style="{ color: 'var(--color-search-text)' }"
         @click="focusInnerInput"
       >

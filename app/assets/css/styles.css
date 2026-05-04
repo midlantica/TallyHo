@@ -261,10 +261,10 @@ div > p:last-of-type {
   margin-bottom: 0 !important;
 }
 
-/* Custom Scrollbar Styling */
+/* Custom Scrollbar Styling — dark theme default: white thumb */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #cf142b transparent; /* union-red-500 */
+  scrollbar-color: white transparent;
 }
 
 *::-webkit-scrollbar {
@@ -276,13 +276,13 @@ div > p:last-of-type {
 }
 
 *::-webkit-scrollbar-thumb {
-  background-color: #012169; /* union-blue-900 */
+  background-color: white;
   border-radius: 6px;
   border: none;
 }
 
 *::-webkit-scrollbar-thumb:hover {
-  background-color: #162d78; /* union-blue-700 — slightly lighter on hover */
+  background-color: #cccccc;
 }
 
 .about,
@@ -543,7 +543,7 @@ div > p:last-of-type {
 }
 
 [data-theme='light'] * {
-  scrollbar-color: #cf142b #e0e0e0; /* union-red-500 on union-white-200 */
+  scrollbar-color: #012169 #e0e0e0; /* dark ocean-blue thumb on pale grey track */
 }
 
 [data-theme='light'] *::-webkit-scrollbar-thumb {

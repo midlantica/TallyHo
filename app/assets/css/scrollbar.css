@@ -23,7 +23,7 @@
 
   /* Accent thumb separated by border to reveal track behind */
   .scroll-container-stable::-webkit-scrollbar-thumb {
-    background: var(--accent);
+    background: white;
     border-radius: 999px;
     /* border removed per request */
     transition: background 0.25s ease;
@@ -31,7 +31,7 @@
   }
 
   .scroll-container-stable::-webkit-scrollbar-thumb:hover {
-    background: var(--light);
+    background: #cccccc;
   }
 
   .scroll-container-stable {
@@ -63,8 +63,19 @@
   /* Firefox scoped styling */
   .scroll-container-stable {
     scrollbar-width: thin; /* or auto */
-    scrollbar-color: var(--accent) var(--scrollbar-track-bg); /* solid track color */
+    scrollbar-color: white var(--scrollbar-track-bg); /* dark: white thumb */
   }
+}
+
+/* Light theme override for .scroll-container-stable */
+[data-theme='light'] .scroll-container-stable::-webkit-scrollbar-thumb {
+  background: #012169; /* union-blue-900 — dark ocean-blue */
+}
+[data-theme='light'] .scroll-container-stable::-webkit-scrollbar-thumb:hover {
+  background: #162d78; /* union-blue-700 */
+}
+[data-theme='light'] .scroll-container-stable {
+  scrollbar-color: #012169 var(--scrollbar-track-bg);
 }
 
 @media (max-width: 767px) {

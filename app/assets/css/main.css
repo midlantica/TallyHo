@@ -34,8 +34,8 @@
   --color-text-muted: #7f93ce; /* union-blue-300 — muted secondary text */
   --color-logo-byline: #d5ddf0; /* union-blue-100 — logo byline */
   --color-logo-npc-grey: #8a8a8a;
-  --color-search-bg: #f0f0f0; /* union-white-100 — search input background */
-  --color-search-text: #012169; /* union-blue-900 — search input text & icons */
+  --color-search-bg: #4a7ab5; /* light ocean-blue — search input background */
+  --color-search-text: #ffffff; /* white — search input text & icons */
   --color-pill-bg: #012169; /* union-blue-900 — act tag pill background */
   --color-pill-bg-hover: #162d78; /* union-blue-700 — pill hover */
   --color-pill-text: #ffffff; /* white — pill text */
