@@ -4,7 +4,7 @@ profile: 'Richard Ayoade'
 status: 'comedian'
 ---
 
-![Richard Ayoade](/profiles/acts/richard-ayoade.jpg)
+![Richard Ayoade](/profiles/acts/richard-ayoade.webp)
 
 ## Richard Ayoade
 

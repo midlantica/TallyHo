@@ -98,11 +98,13 @@
       if (tag === 'h2') return false
 
       // Skip image paragraphs
+      // content can be ['img', {src}, ''] directly, or [['img', ...], ...] (array of children)
       if (tag === 'p' && Array.isArray(content)) {
         const isImageParagraph =
-          content.length > 0 &&
-          Array.isArray(content[0]) &&
-          content[0][0] === 'img'
+          content[0] === 'img' || // direct: ['img', {src}, '']
+          (content.length > 0 &&
+            Array.isArray(content[0]) &&
+            content[0][0] === 'img') // children array
         if (isImageParagraph) return false
       }
 
@@ -133,7 +135,13 @@
         }
 
         // Check for paragraph containing an image
+        // content (element[2]) can be the img array directly: ['img', {src}, '']
         if (tag === 'p' && Array.isArray(content)) {
+          // Direct image: ['p', {}, ['img', {src}, '']]
+          if (content[0] === 'img' && content[1]?.src) {
+            return content[1].src
+          }
+          // Array of children: ['p', {}, [['img', {src}, ''], ...]]
           for (const child of content) {
             if (Array.isArray(child) && child[0] === 'img' && child[1]?.src) {
               return child[1].src
@@ -200,11 +208,12 @@
 
       if (tag === 'p') {
         // Check if this is an image paragraph
+        // content can be ['img', {src}, ''] directly, or [['img', ...], ...] (array of children)
         const isImageParagraph =
           Array.isArray(content) &&
           content.length > 0 &&
-          Array.isArray(content[0]) &&
-          content[0][0] === 'img'
+          (content[0] === 'img' || // direct: ['img', {src}, '']
+            (Array.isArray(content[0]) && content[0][0] === 'img')) // children array
 
         if (!isImageParagraph) {
           // Regular text paragraph

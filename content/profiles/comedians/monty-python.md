@@ -4,7 +4,7 @@ profile: 'Monty Python'
 status: 'comedian'
 ---
 
-![Monty Python](/profiles/acts/monty-python.jpg)
+![Monty Python](/profiles/acts/monty-python.webp)
 
 ## Monty Python
 

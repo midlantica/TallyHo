@@ -4,7 +4,7 @@ profile: 'Billy Connolly'
 status: 'comedian'
 ---
 
-![Billy Connolly](/profiles/acts/billy-connolly.jpg)
+![Billy Connolly](/profiles/acts/billy-connolly.webp)
 
 ## Billy Connolly
 

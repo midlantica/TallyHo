@@ -4,7 +4,7 @@ profile: 'Jennifer Saunders'
 status: 'comedian'
 ---
 
-![Jennifer Saunders](/profiles/acts/jennifer-saunders.jpg)
+![Jennifer Saunders](/profiles/acts/jennifer-saunders.webp)
 
 ## Jennifer Saunders
 

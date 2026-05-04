@@ -4,7 +4,7 @@ profile: 'John Bishop'
 status: 'comedian'
 ---
 
-![John Bishop](/profiles/acts/john-bishop.jpg)
+![John Bishop](/profiles/acts/john-bishop.webp)
 
 ## John Bishop
 

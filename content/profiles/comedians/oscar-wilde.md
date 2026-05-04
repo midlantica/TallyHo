@@ -4,7 +4,7 @@ profile: 'Oscar Wilde'
 status: 'comedian'
 ---
 
-![Oscar Wilde](/profiles/acts/oscar-wilde.jpg)
+![Oscar Wilde](/profiles/acts/oscar-wilde.webp)
 
 ## Oscar Wilde
 

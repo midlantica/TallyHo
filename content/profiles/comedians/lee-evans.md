@@ -4,7 +4,7 @@ profile: 'Lee Evans'
 status: 'comedian'
 ---
 
-![Lee Evans](/profiles/acts/lee-evans.jpg)
+![Lee Evans](/profiles/acts/lee-evans.webp)
 
 ## Lee Evans
 

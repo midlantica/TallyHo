@@ -340,9 +340,9 @@ export default defineNuxtConfig({
         // Preload critical logo image
         {
           rel: 'preload',
-          href: '/WakeUpNPC-logo.svg',
+          href: '/LovelyBunchOfCoconuts.png',
           as: 'image',
-          type: 'image/svg+xml',
+          type: 'image/png',
           fetchpriority: 'high',
         },
       ],

@@ -4,7 +4,7 @@ profile: 'Dawn French'
 status: 'comedian'
 ---
 
-![Dawn French](/profiles/acts/dawn-french.jpg)
+![Dawn French](/profiles/acts/dawn-french.webp)
 
 ## Dawn French
 

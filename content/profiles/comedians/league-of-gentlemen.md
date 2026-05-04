@@ -4,7 +4,7 @@ profile: 'The League of Gentlemen'
 status: 'comedian'
 ---
 
-![The League of Gentlemen](/profiles/acts/league-of-gentlemen.jpg)
+![The League of Gentlemen](/profiles/acts/league-of-gentlemen.webp)
 
 ## The League of Gentlemen
 

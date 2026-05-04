@@ -4,7 +4,7 @@ profile: 'Michael McIntyre'
 status: 'comedian'
 ---
 
-![Michael McIntyre](/profiles/acts/michael-mcintyre.jpg)
+![Michael McIntyre](/profiles/acts/michael-mcintyre.webp)
 
 ## Michael McIntyre
 

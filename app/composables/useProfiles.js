@@ -17,8 +17,9 @@ export const useProfiles = () => {
 
       // Transform profiles to add searchable text
       const profiles = (allProfiles || []).map((profile) => {
-        const profileName = profile.meta?.profile || ''
-        const status = profile.meta?.status || ''
+        const profileName =
+          profile.profile || profile.meta?.profile || profile.title || ''
+        const status = profile.status || profile.meta?.status || ''
         const searchText = extractSearchableText(profile.body, {
           profile: profileName,
           status,

@@ -4,7 +4,7 @@ profile: 'Greg Davies'
 status: 'comedian'
 ---
 
-![Greg Davies](/profiles/acts/greg-davies.jpg)
+![Greg Davies](/profiles/acts/greg-davies.webp)
 
 ## Greg Davies
 

@@ -4,7 +4,7 @@ profile: 'Tony Hancock'
 status: 'comedian'
 ---
 
-![Tony Hancock](/profiles/acts/tony-hancock.jpg)
+![Tony Hancock](/profiles/acts/tony-hancock.webp)
 
 ## Tony Hancock
 

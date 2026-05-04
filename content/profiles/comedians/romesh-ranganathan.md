@@ -4,7 +4,7 @@ profile: 'Romesh Ranganathan'
 status: 'comedian'
 ---
 
-![Romesh Ranganathan](/profiles/acts/romesh-ranganathan.jpg)
+![Romesh Ranganathan](/profiles/acts/romesh-ranganathan.webp)
 
 ## Romesh Ranganathan
 

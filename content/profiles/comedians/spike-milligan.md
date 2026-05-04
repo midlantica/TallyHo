@@ -4,7 +4,7 @@ profile: 'Spike Milligan'
 status: 'comedian'
 ---
 
-![Spike Milligan](/profiles/acts/spike-milligan.jpg)
+![Spike Milligan](/profiles/acts/spike-milligan.webp)
 
 ## Spike Milligan
 

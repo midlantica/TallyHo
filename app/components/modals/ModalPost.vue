@@ -318,6 +318,25 @@
     font-weight: 400;
   }
 
+  /* --- Images --- */
+  .post-modal-content :deep(img) {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
+
+  /* Actor grid: images inside a tight ul/li layout */
+  .post-modal-content :deep(.actor-grid) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 1rem;
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
+
   /* --- Last child of any type should not add trailing space --- */
   .post-modal-content :deep(:last-child) {
     margin-bottom: 0;

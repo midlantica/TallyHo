@@ -4,7 +4,7 @@ profile: 'Benny Hill'
 status: 'comedian'
 ---
 
-![Benny Hill](/profiles/acts/benny-hill.jpg)
+![Benny Hill](/profiles/acts/benny-hill.webp)
 
 ## Benny Hill
 

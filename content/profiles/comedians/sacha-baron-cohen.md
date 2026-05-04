@@ -4,7 +4,7 @@ profile: 'Sacha Baron Cohen'
 status: 'comedian'
 ---
 
-![Sacha Baron Cohen](/profiles/acts/sacha-baron-cohen.jpg)
+![Sacha Baron Cohen](/profiles/acts/sacha-baron-cohen.webp)
 
 ## Sacha Baron Cohen
 

@@ -4,7 +4,7 @@ profile: 'Ricky Gervais'
 status: 'comedian'
 ---
 
-![Ricky Gervais](/profiles/acts/ricky-gervais.jpg)
+![Ricky Gervais](/profiles/acts/ricky-gervais.webp)
 
 ## Ricky Gervais
 

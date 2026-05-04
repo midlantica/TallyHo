@@ -4,7 +4,7 @@ profile: 'Fry and Laurie'
 status: 'comedian'
 ---
 
-![Fry and Laurie](/profiles/acts/fry-and-laurie.jpg)
+![Fry and Laurie](/profiles/acts/fry-and-laurie.webp)
 
 ## Fry and Laurie
 

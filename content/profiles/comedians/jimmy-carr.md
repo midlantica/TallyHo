@@ -4,7 +4,7 @@ profile: 'Jimmy Carr'
 status: 'comedian'
 ---
 
-![Jimmy Carr](/profiles/acts/jimmy-carr.jpg)
+![Jimmy Carr](/profiles/acts/jimmy-carr.webp)
 
 ## Jimmy Carr
 

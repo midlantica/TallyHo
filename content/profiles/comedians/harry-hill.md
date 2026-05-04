@@ -4,7 +4,7 @@ profile: 'Harry Hill'
 status: 'comedian'
 ---
 
-![Harry Hill](/profiles/acts/harry-hill.jpg)
+![Harry Hill](/profiles/acts/harry-hill.webp)
 
 ## Harry Hill
 

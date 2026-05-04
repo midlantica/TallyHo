@@ -4,7 +4,7 @@ profile: 'Sarah Millican'
 status: 'comedian'
 ---
 
-![Sarah Millican](/profiles/acts/sarah-millican.jpg)
+![Sarah Millican](/profiles/acts/sarah-millican.webp)
 
 ## Sarah Millican
 

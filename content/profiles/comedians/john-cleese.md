@@ -4,7 +4,7 @@ profile: 'John Cleese'
 status: 'comedian'
 ---
 
-![John Cleese](/profiles/acts/john-cleese.jpg)
+![John Cleese](/profiles/acts/john-cleese.webp)
 
 ## John Cleese
 

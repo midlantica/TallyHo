@@ -4,7 +4,7 @@ profile: 'Little Britain'
 status: 'comedian'
 ---
 
-![Little Britain](/profiles/acts/little-britain.jpg)
+![Little Britain](/profiles/acts/little-britain.webp)
 
 ## Little Britain
 

@@ -4,7 +4,7 @@ profile: 'Tommy Cooper'
 status: 'comedian'
 ---
 
-![Tommy Cooper](/profiles/acts/tommy-cooper.jpg)
+![Tommy Cooper](/profiles/acts/tommy-cooper.webp)
 
 ## Tommy Cooper
 

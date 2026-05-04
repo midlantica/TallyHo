@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="profile && profileName"
-    class="card group hover:border-theme-border-hover text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col rounded-lg transition-colors"
+    class="card group text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col rounded-lg transition-all duration-200 hover:[box-shadow:0_0_0_1px_rgba(255,255,255,0.9),0_0_12px_3px_rgba(255,255,255,0.35)]"
     @click="openModal"
   >
     <!-- Like button -->
@@ -67,9 +67,17 @@
     slug: String,
   })
 
-  // Extract profile name and status from meta
-  const profileName = computed(() => props.profile?.meta?.profile || '')
-  const profileStatus = computed(() => props.profile?.meta?.status || '')
+  // Extract profile name and status - support both top-level fields and meta-nested fields
+  const profileName = computed(
+    () =>
+      props.profile?.profile ||
+      props.profile?.meta?.profile ||
+      props.profile?.title ||
+      ''
+  )
+  const profileStatus = computed(
+    () => props.profile?.status || props.profile?.meta?.status || 'comedian'
+  )
 
   // Create bio content object for ContentRenderer (excluding h2 and images)
   const bioContent = computed(() => {
@@ -83,11 +91,13 @@
       if (tag === 'h2') return false
 
       // Skip image paragraphs
+      // content can be ['img', {src}, ''] directly, or [['img', ...], ...] (array of children)
       if (tag === 'p' && Array.isArray(content)) {
         const isImageParagraph =
-          content.length > 0 &&
-          Array.isArray(content[0]) &&
-          content[0][0] === 'img'
+          content[0] === 'img' || // direct: ['img', {src}, '']
+          (content.length > 0 &&
+            Array.isArray(content[0]) &&
+            content[0][0] === 'img') // children array
         if (isImageParagraph) return false
       }
 

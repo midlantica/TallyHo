@@ -4,7 +4,7 @@ profile: 'Rowan Atkinson'
 status: 'comedian'
 ---
 
-![Rowan Atkinson](/profiles/acts/rowan-atkinson.jpg)
+![Rowan Atkinson](/profiles/acts/rowan-atkinson.webp)
 
 ## Rowan Atkinson
 

@@ -4,7 +4,7 @@ profile: 'Mitchell and Webb'
 status: 'comedian'
 ---
 
-![Mitchell and Webb](/profiles/acts/mitchell-and-webb.jpg)
+![Mitchell and Webb](/profiles/acts/mitchell-and-webb.webp)
 
 ## Mitchell and Webb
 

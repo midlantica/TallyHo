@@ -4,7 +4,7 @@ profile: 'Peter Cook'
 status: 'comedian'
 ---
 
-![Peter Cook](/profiles/acts/peter-cook.jpg)
+![Peter Cook](/profiles/acts/peter-cook.webp)
 
 ## Peter Cook
 

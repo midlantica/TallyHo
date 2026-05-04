@@ -4,7 +4,7 @@ profile: 'Frankie Howerd'
 status: 'comedian'
 ---
 
-![Frankie Howerd](/profiles/acts/frankie-howerd.jpg)
+![Frankie Howerd](/profiles/acts/frankie-howerd.webp)
 
 ## Frankie Howerd
 

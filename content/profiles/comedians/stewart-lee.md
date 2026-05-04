@@ -4,7 +4,7 @@ profile: 'Stewart Lee'
 status: 'comedian'
 ---
 
-![Stewart Lee](/profiles/acts/stewart-lee.jpg)
+![Stewart Lee](/profiles/acts/stewart-lee.webp)
 
 ## Stewart Lee
 

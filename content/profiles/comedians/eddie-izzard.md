@@ -4,7 +4,7 @@ profile: 'Eddie Izzard'
 status: 'comedian'
 ---
 
-![Eddie Izzard](/profiles/acts/eddie-izzard.jpg)
+![Eddie Izzard](/profiles/acts/eddie-izzard.webp)
 
 ## Eddie Izzard
 

@@ -4,7 +4,7 @@ profile: 'Bill Bailey'
 status: 'comedian'
 ---
 
-![Bill Bailey](/profiles/acts/bill-bailey.jpg)
+![Bill Bailey](/profiles/acts/bill-bailey.webp)
 
 ## Bill Bailey
 

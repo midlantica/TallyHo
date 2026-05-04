@@ -4,7 +4,7 @@ profile: 'Eric Idle'
 status: 'comedian'
 ---
 
-![Eric Idle](/profiles/acts/eric-idle.jpg)
+![Eric Idle](/profiles/acts/eric-idle.webp)
 
 ## Eric Idle
 

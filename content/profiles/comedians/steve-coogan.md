@@ -4,7 +4,7 @@ profile: 'Steve Coogan'
 status: 'comedian'
 ---
 
-![Steve Coogan](/profiles/acts/steve-coogan.jpg)
+![Steve Coogan](/profiles/acts/steve-coogan.webp)
 
 ## Steve Coogan
 

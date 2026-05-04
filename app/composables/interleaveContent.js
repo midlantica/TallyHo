@@ -1,7 +1,6 @@
 // composables/interleaveContent.js
-// Core pattern engine: Evenly distributes quotes, memes, and posts across the wall.
-// Posts always appear in 2-column memeRow slots (paired with another post or meme).
-// Uses proportional spacing so like-types never bunch together regardless of counts.
+// Core pattern engine: Evenly distributes quotes, memes/posts, and profiles across the wall.
+// Uses a single three-way proportional pass — no separate drain blocks, no end-bunching.
 // Hard cap: never more than 2 consecutive same-type rows.
 // - Deterministic (seeded) optional shuffle for idempotence
 // - Non‑mutating (does not splice input arrays)
@@ -49,12 +48,12 @@ function seededShuffle(arr, rng) {
  *
  * Strategy:
  *  1. Shuffle all inputs with the seeded RNG.
- *  2. Merge memes + posts into a single shuffled pairPool (so left/right columns
- *     are random, not "all memes left, all posts right").
- *  3. Build a target slot sequence using Bresenham proportional spacing between
- *     quote-slots and memeRow-slots, capped at max 2 consecutive same type.
- *  4. Fill slots from the shuffled pools — no "drain at end" that causes bunching.
- *     Any overflow is interleaved back into the output proportionally.
+ *  2. Merge memes + posts into a single shuffled pairPool.
+ *  3. Build ONE unified slot sequence distributing all three types (quote, memeRow,
+ *     profile) proportionally using multi-type Bresenham — no separate profile
+ *     interval insertion, no drain blocks at the end.
+ *  4. Fill slots from three pools in a single pass.
+ *  5. Any truly leftover items (rounding edge cases) appended one-by-one alternating.
  *
  * Posts always appear in memeRow slots (2-column grid) — never standalone.
  *
@@ -65,7 +64,6 @@ function seededShuffle(arr, rng) {
  * @param {string}  [options.seed]            - Seed for deterministic shuffle
  * @param {boolean} [options.enableShuffle=true]
  * @param {Array}   [options.profiles]
- * @param {number}  [options.profileInterval=4]
  * @param {Array}   [options.posts]           - Always placed in memeRow pairs
  * @returns {Array} pattern items (types: quote | memeRow | profile)
  */
@@ -74,7 +72,6 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
     seed,
     enableShuffle = true,
     profiles = [],
-    profileInterval = 4,
     posts = [],
   } = options
 
@@ -87,32 +84,25 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
   const p  = enableShuffle ? seededShuffle(profiles, rng) : [...profiles]
 
   // ── 2. Build pairPool: merge memes + posts, then shuffle ─────────────────
-  // Tag each item with its type so the renderer knows what to render.
   const tagged = [
     ...m.map(item => ({ ...item, _type: 'meme' })),
     ...po.map(item => ({ ...item, _type: 'post' })),
   ]
-  // Shuffle the merged pool so memes and posts are randomly distributed
-  // across left/right columns — no predictable "memes left, posts right" pattern.
   const pairPool = enableShuffle ? seededShuffle(tagged, rng) : tagged
 
-  // ── 3. Build slot sequence ───────────────────────────────────────────────
-  // We want roughly equal visual weight: 1 memeRow ≈ 1 quote in terms of
-  // vertical space. Target ratio: max 2 quotes per memeRow (classic magazine feel).
-  // Cap quotes so they never overwhelm memeRows — excess quotes go to overflow drain.
-  const totalMemeRows   = Math.ceil(pairPool.length / 2)
-  // Cap: at most 2 quotes per memeRow in the main pass to prevent bunching
-  const cappedQuoteSlots = Math.min(q.length, totalMemeRows * 2)
-  const totalQuoteSlots = cappedQuoteSlots
+  // ── 3. Compute counts for all three types ────────────────────────────────
+  const totalMemeRows = Math.ceil(pairPool.length / 2)
+  const totalQuotes   = q.length
+  const totalProfiles = p.length
 
-  const slots = buildBalancedSlots(totalQuoteSlots, totalMemeRows, rng)
+  // ── 4. Build ONE unified slot sequence for all three types ───────────────
+  const slots = buildThreeWaySlots(totalQuotes, totalMemeRows, totalProfiles, rng)
 
-  // ── 4. Fill slots ────────────────────────────────────────────────────────
+  // ── 5. Fill slots from three pools in a single pass ──────────────────────
   const output = []
-  let qi = 0
+  let qi      = 0
   let pairIdx = 0
-  let slotsProcessed = 0
-  let pi = 0
+  let pi      = 0
 
   for (const slot of slots) {
     if (slot === 'quote' && qi < q.length) {
@@ -122,54 +112,30 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
       if (pairIdx < pairPool.length) rowItems.push(pairPool[pairIdx++])
       if (pairIdx < pairPool.length) rowItems.push(pairPool[pairIdx++])
       if (rowItems.length > 0) output.push({ type: 'memeRow', data: rowItems })
-    }
-
-    slotsProcessed++
-
-    // Insert profiles at regular intervals
-    if (profileInterval > 0 && slotsProcessed % profileInterval === 0 && pi < p.length) {
+    } else if (slot === 'profile' && pi < p.length) {
       output.push({ type: 'profile', data: p[pi++] })
     }
   }
 
-  // ── 5. Drain overflow — interleaved, not appended in a block ─────────────
-  // If quotes > memeRows (common), remaining quotes are spread among remaining
-  // memeRows rather than dumped at the end.
-  const remainingQuotes   = q.slice(qi)
-  const remainingPairPool = pairPool.slice(pairIdx)
-  const remainingMemeRows = Math.ceil(remainingPairPool.length / 2)
-
-  if (remainingQuotes.length > 0 || remainingMemeRows > 0) {
-    const drainSlots = buildBalancedSlots(remainingQuotes.length, remainingMemeRows, rng)
-    let dqi = 0
-    let dpi = 0
-
-    for (const slot of drainSlots) {
-      if (slot === 'quote' && dqi < remainingQuotes.length) {
-        output.push({ type: 'quote', data: remainingQuotes[dqi++] })
-      } else if (slot === 'memeRow') {
-        const rowItems = []
-        if (dpi < remainingPairPool.length) rowItems.push(remainingPairPool[dpi++])
-        if (dpi < remainingPairPool.length) rowItems.push(remainingPairPool[dpi++])
-        if (rowItems.length > 0) output.push({ type: 'memeRow', data: rowItems })
-      }
-    }
-
-    // Any truly leftover items (shouldn't happen but safety net)
-    while (dqi < remainingQuotes.length) {
-      output.push({ type: 'quote', data: remainingQuotes[dqi++] })
-    }
-    while (dpi < remainingPairPool.length) {
-      const rowItems = []
-      if (dpi < remainingPairPool.length) rowItems.push(remainingPairPool[dpi++])
-      if (dpi < remainingPairPool.length) rowItems.push(remainingPairPool[dpi++])
-      if (rowItems.length > 0) output.push({ type: 'memeRow', data: rowItems })
-    }
+  // ── 6. Safety net: append any truly leftover items, alternating types ────
+  // This should rarely trigger — only if rounding causes slot count mismatch.
+  const leftovers = []
+  while (qi < q.length)      leftovers.push({ type: 'quote',   data: q[qi++] })
+  while (pi < p.length)      leftovers.push({ type: 'profile', data: p[pi++] })
+  while (pairIdx < pairPool.length) {
+    const rowItems = []
+    if (pairIdx < pairPool.length) rowItems.push(pairPool[pairIdx++])
+    if (pairIdx < pairPool.length) rowItems.push(pairPool[pairIdx++])
+    if (rowItems.length > 0) leftovers.push({ type: 'memeRow', data: rowItems })
   }
 
-  // Remaining profiles
-  while (pi < p.length) {
-    output.push({ type: 'profile', data: p[pi++] })
+  // Interleave leftovers into output rather than appending as a block
+  if (leftovers.length > 0) {
+    const step = Math.max(1, Math.floor(output.length / leftovers.length))
+    for (let i = 0; i < leftovers.length; i++) {
+      const insertAt = Math.min(output.length, (i + 1) * step)
+      output.splice(insertAt, 0, leftovers[i])
+    }
   }
 
   // ── Meta ─────────────────────────────────────────────────────────────────
@@ -177,11 +143,11 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
     value: {
       seed: seed || null,
       counts: {
-        quotesUsed: q.length,
-        memesUsed: m.length,
-        postsUsed: po.length,
-        profilesUsed: pi,
-        total: output.length,
+        quotesUsed:   q.length,
+        memesUsed:    m.length,
+        postsUsed:    po.length,
+        profilesUsed: p.length,
+        total:        output.length,
       },
     },
     enumerable: false,
@@ -191,40 +157,61 @@ export function interleaveContent(_grifts, quotes, memes, options = {}) {
 }
 
 /**
- * Build a balanced slot sequence with:
- *  - Bresenham proportional distribution of quotes vs memeRows
- *  - Hard cap of max 2 consecutive same-type slots
- *  - Slight jitter via rng to break up perfectly regular patterns
+ * Build a unified slot sequence distributing three types proportionally.
+ *
+ * Uses multi-dimensional Bresenham (error accumulation per type) so each type
+ * appears at its natural frequency throughout the entire sequence.
+ * Hard cap: max 2 consecutive same-type slots — swaps with nearest opposite ahead.
+ *
+ * @param {number} quoteCount
+ * @param {number} memeRowCount
+ * @param {number} profileCount
+ * @param {Function|null} rng
+ * @returns {string[]} array of 'quote' | 'memeRow' | 'profile'
  */
-function buildBalancedSlots(quoteSlots, memeRowSlots, rng) {
-  const total = quoteSlots + memeRowSlots
+function buildThreeWaySlots(quoteCount, memeRowCount, profileCount, rng) {
+  const total = quoteCount + memeRowCount + profileCount
   if (total === 0) return []
-  if (quoteSlots === 0) return Array(memeRowSlots).fill('memeRow')
-  if (memeRowSlots === 0) return Array(quoteSlots).fill('quote')
 
+  // Build type list with counts > 0 only
+  const types = []
+  if (quoteCount   > 0) types.push({ name: 'quote',   count: quoteCount })
+  if (memeRowCount > 0) types.push({ name: 'memeRow', count: memeRowCount })
+  if (profileCount > 0) types.push({ name: 'profile', count: profileCount })
+
+  if (types.length === 1) return Array(types[0].count).fill(types[0].name)
+
+  // Multi-type Bresenham: each type accumulates error proportional to its count.
+  // On each step, the type with the highest accumulated error "wins" the slot.
   const slots = []
+  const acc = types.map(() => 0)
 
-  // Bresenham proportional distribution
-  let qAcc = 0
-  let mAcc = 0
   for (let i = 0; i < total; i++) {
-    qAcc += quoteSlots
-    mAcc += memeRowSlots
-    if (qAcc >= mAcc) {
-      slots.push('quote')
-      qAcc -= total
-    } else {
-      slots.push('memeRow')
-      mAcc -= total
+    // Accumulate error for each type
+    for (let t = 0; t < types.length; t++) {
+      acc[t] += types[t].count
     }
+
+    // Find the type with the highest accumulator
+    let best = 0
+    for (let t = 1; t < types.length; t++) {
+      if (acc[t] > acc[best]) best = t
+    }
+
+    slots.push(types[best].name)
+    acc[best] -= total
   }
 
-  // Hard cap: max 2 consecutive same-type — swap with nearest opposite ahead
+  // Hard cap: max 2 consecutive same-type — swap with nearest different type ahead
   for (let i = 2; i < slots.length; i++) {
     if (slots[i] === slots[i - 1] && slots[i] === slots[i - 2]) {
-      const needed = slots[i] === 'quote' ? 'memeRow' : 'quote'
+      const needed = slots[i] !== 'quote'    ? 'quote'
+                   : slots[i] !== 'memeRow'  ? 'memeRow'
+                   : 'profile'
+
+      // Find the nearest slot ahead that is a different type
       for (let j = i + 1; j < slots.length; j++) {
-        if (slots[j] === needed) {
+        if (slots[j] !== slots[i]) {
           ;[slots[i], slots[j]] = [slots[j], slots[i]]
           break
         }

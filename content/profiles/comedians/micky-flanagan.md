@@ -4,7 +4,7 @@ profile: 'Micky Flanagan'
 status: 'comedian'
 ---
 
-![Micky Flanagan](/profiles/acts/micky-flanagan.jpg)
+![Micky Flanagan](/profiles/acts/micky-flanagan.webp)
 
 ## Micky Flanagan
 

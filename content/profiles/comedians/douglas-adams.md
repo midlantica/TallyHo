@@ -4,7 +4,7 @@ profile: 'Douglas Adams'
 status: 'comedian'
 ---
 
-![Douglas Adams](/profiles/acts/douglas-adams.jpg)
+![Douglas Adams](/profiles/acts/douglas-adams.webp)
 
 ## Douglas Adams
 

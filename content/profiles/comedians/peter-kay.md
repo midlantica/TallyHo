@@ -4,7 +4,7 @@ profile: 'Peter Kay'
 status: 'comedian'
 ---
 
-![Peter Kay](/profiles/acts/peter-kay.jpg)
+![Peter Kay](/profiles/acts/peter-kay.webp)
 
 ## Peter Kay
 

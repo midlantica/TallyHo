@@ -4,7 +4,7 @@ profile: 'Morecambe and Wise'
 status: 'comedian'
 ---
 
-![Morecambe and Wise](/profiles/acts/morecambe-and-wise.jpg)
+![Morecambe and Wise](/profiles/acts/morecambe-and-wise.webp)
 
 ## Morecambe and Wise
 

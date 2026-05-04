@@ -4,7 +4,7 @@ profile: 'Russell Howard'
 status: 'comedian'
 ---
 
-![Russell Howard](/profiles/acts/russell-howard.jpg)
+![Russell Howard](/profiles/acts/russell-howard.webp)
 
 ## Russell Howard
 

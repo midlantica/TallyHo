@@ -4,7 +4,7 @@ profile: 'James Acaster'
 status: 'comedian'
 ---
 
-![James Acaster](/profiles/acts/james-acaster.jpg)
+![James Acaster](/profiles/acts/james-acaster.webp)
 
 ## James Acaster
 

@@ -4,7 +4,7 @@ profile: 'The Mighty Boosh'
 status: 'comedian'
 ---
 
-![The Mighty Boosh](/profiles/acts/mighty-boosh.jpg)
+![The Mighty Boosh](/profiles/acts/mighty-boosh.webp)
 
 ## The Mighty Boosh
 

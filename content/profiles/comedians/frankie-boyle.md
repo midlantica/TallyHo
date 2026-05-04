@@ -4,7 +4,7 @@ profile: 'Frankie Boyle'
 status: 'comedian'
 ---
 
-![Frankie Boyle](/profiles/acts/frankie-boyle.jpg)
+![Frankie Boyle](/profiles/acts/frankie-boyle.webp)
 
 ## Frankie Boyle
 

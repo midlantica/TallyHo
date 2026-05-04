@@ -4,7 +4,7 @@ profile: 'Vic and Bob'
 status: 'comedian'
 ---
 
-![Vic and Bob](/profiles/acts/vic-and-bob.jpg)
+![Vic and Bob](/profiles/acts/vic-and-bob.webp)
 
 ## Vic and Bob
 

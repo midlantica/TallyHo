@@ -4,7 +4,7 @@ profile: 'Alan Carr'
 status: 'comedian'
 ---
 
-![Alan Carr](/profiles/acts/alan-carr.jpg)
+![Alan Carr](/profiles/acts/alan-carr.webp)
 
 ## Alan Carr
 
