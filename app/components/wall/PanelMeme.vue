@@ -3,7 +3,7 @@
   <div>
     <template v-if="meme && meme.image && slug">
       <div
-        class="card group hover:border-theme-border-hover hover:bg-theme-surface relative isolate mx-auto h-full w-full cursor-pointer! overflow-hidden rounded-md p-3"
+        class="card group relative isolate mx-auto h-full w-full cursor-pointer! overflow-hidden rounded-md p-3 ring-2 ring-transparent transition-all duration-200 hover:ring-white hover:ring-offset-1 hover:ring-offset-transparent"
         style="min-height: 200px; aspect-ratio: 1 / 1; contain: layout"
         @click="openModal"
       >
@@ -31,6 +31,17 @@
           :spinner-size="32"
           @load="onImageLoad"
         />
+        <!-- Name label overlay -->
+        <div
+          v-if="meme.title"
+          class="pointer-events-none absolute right-0 bottom-0 left-0 rounded-b-md bg-gradient-to-t from-black/80 to-transparent px-2 pt-6 pb-2"
+        >
+          <p
+            class="truncate text-center text-sm leading-tight font-semibold text-white drop-shadow-md"
+          >
+            {{ meme.title }}
+          </p>
+        </div>
       </div>
     </template>
     <template v-else-if="meme && meme.image">
