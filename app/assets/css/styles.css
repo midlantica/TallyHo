@@ -641,3 +641,39 @@ div > p:last-of-type {
     #012169 60px
   );
 }
+
+/* ── Dark theme: vertical gradient on wall panel cards ──────── */
+:root .card,
+[data-theme='dark'] .card {
+  background-color: transparent;
+  background-image: linear-gradient(
+    to bottom,
+    hsl(227 68% 25% / 1) 0%,
+    hsl(227 68% 30% / 1) 100%
+  );
+  border-top: 1px solid hsl(227 68% 15% / 0.8) !important;
+}
+
+/* ── Light theme: soft union-blue-50 panels ─────────────────── */
+[data-theme='light'] .card {
+  background-color: #eef1f8 !important; /* union-blue-50 */
+  background-image: none !important;
+  border-top: 1px solid rgba(1, 33, 105, 0.12) !important;
+}
+
+/* ── Dark theme: search input text bolder and larger ────────── */
+:root #search-input,
+[data-theme='dark'] #search-input {
+  font-weight: 400 !important;
+  font-size: 1.15rem !important;
+}
+
+/* ── Ensure pointer cursor on all wall panel wrappers ───────── */
+[role='button'],
+[role='button'] *,
+[role='button'] .card,
+.card,
+.quotePanel,
+.postPanel {
+  cursor: pointer !important;
+}

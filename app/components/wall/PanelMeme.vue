@@ -3,7 +3,7 @@
   <div>
     <template v-if="meme && meme.image && slug">
       <div
-        class="card group relative isolate mx-auto h-full w-full cursor-pointer! overflow-hidden rounded-md p-3 transition-all duration-200 hover:[box-shadow:0_0_0_1px_rgba(255,255,255,0.9),0_0_12px_3px_rgba(255,255,255,0.35)]"
+        class="card group relative isolate mx-auto h-full w-full cursor-pointer! overflow-hidden rounded-md p-3 transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
         style="min-height: 200px; aspect-ratio: 1 / 1; contain: layout"
         @click="openModal"
       >

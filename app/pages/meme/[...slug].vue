@@ -3,7 +3,7 @@
 <template>
   <div
     :key="`meme-${route.path}`"
-    class="grid h-full grid-rows-[auto_1fr] gap-3 overflow-hidden px-0"
+    class="grid h-full grid-rows-[auto_1fr] gap-1 overflow-hidden px-0"
   >
     <!-- Search Bar (fixed at top) -->
     <div class="flex justify-center">
@@ -22,7 +22,7 @@
       class="scroll-container-stable h-full min-h-0 overflow-y-auto rounded-xl"
       style="min-height: 600px"
     >
-      <div class="mx-auto mb-16 w-full max-w-3xl pr-3 pb-16 pl-2 md:px-0">
+      <div class="mx-auto mt-2 mb-16 w-full max-w-3xl pr-3 pb-16 pl-2 md:px-0">
         <main class="pb-8">
           <WallTheWall
             :hide-no-content="true"

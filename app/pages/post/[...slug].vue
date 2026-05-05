@@ -4,7 +4,7 @@
   <div :key="`post-${route.path}`">
     <!-- Background Wall -->
     <section
-      class="grid h-full grid-rows-[auto_1fr] gap-3 overflow-hidden px-0"
+      class="grid h-full grid-rows-[auto_1fr] gap-1 overflow-hidden px-0"
     >
       <div
         class="scroll-container-stable h-full min-h-0 overflow-y-auto rounded-xl"

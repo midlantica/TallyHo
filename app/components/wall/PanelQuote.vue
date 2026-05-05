@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="quote && quote.headings && quote.headings.length > 0 && slug"
-    class="card group quotePanel text-theme-body hover:bg-theme-surface relative isolate flex cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4 transition-all duration-200 hover:[box-shadow:0_0_0_1px_rgba(255,255,255,0.9),0_0_12px_3px_rgba(255,255,255,0.35)]"
+    class="card group quotePanel text-theme-body hover:bg-theme-surface relative isolate flex cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4 transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
     style="min-height: 80px; contain: layout"
     @click="openModal"
   >

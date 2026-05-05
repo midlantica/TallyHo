@@ -63,24 +63,6 @@
           >
             <LogoComponent />
           </button>
-          <div class="flex gap-3" style="margin-top: -11px">
-            <a
-              href="#"
-              aria-label="Visit Lovely Bunch of Coconuts on X"
-              :class="isDark ? 'text-white' : 'text-union-blue-900'"
-              class="p-0.5"
-            >
-              <IconsXTwitter class="icon-halo" :size="20" />
-            </a>
-            <a
-              href="#"
-              aria-label="Visit Lovely Bunch of Coconuts on Facebook"
-              :class="isDark ? 'text-white' : 'text-union-blue-900'"
-              class="p-0.5"
-            >
-              <IconsFacebook class="icon-halo" :size="20" />
-            </a>
-          </div>
         </div>
 
         <!-- Right: About icon (or Home icon when on /about) -->

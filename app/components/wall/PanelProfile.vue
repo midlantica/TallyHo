@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="profile && profileName"
-    class="card group text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col rounded-lg transition-all duration-200 hover:[box-shadow:0_0_0_1px_rgba(255,255,255,0.9),0_0_12px_3px_rgba(255,255,255,0.35)]"
+    class="card group text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col rounded-lg transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
     @click="openModal"
   >
     <!-- Like button -->

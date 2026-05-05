@@ -16,8 +16,8 @@
 :root,
 [data-theme='dark'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
-  --color-bg-base: #3453a8; /* union-blue-500 — page/body background */
-  --color-bg-surface: #010f35; /* union-blue-950 — cards, wall items */
+  --color-bg-base: #010f35; /* union-blue-950 — page/body background */
+  --color-bg-surface: hsl(227 68% 25% / 1); /* cards, wall items */
   --color-bg-elevated: #162d78; /* union-blue-700 — modals, popovers, footer, toasts */
   --color-bg-header: #162d78; /* union-blue-700 — dark header in dark theme */
   --color-bg-input: #5570bb; /* union-blue-400 — form inputs, lighter than body */
@@ -31,11 +31,11 @@
   /* ── Text ─────────────────────────────────────────────── */
   --color-text-body: #d5ddf0; /* union-blue-100 — light navy tint body copy */
   --color-text-heading: #eef1f8; /* union-blue-50 — near-white headings */
-  --color-text-muted: #7f93ce; /* union-blue-300 — muted secondary text */
+  --color-text-muted: #adbae1; /* union-blue-200 — muted secondary text */
   --color-logo-byline: #d5ddf0; /* union-blue-100 — logo byline */
   --color-logo-npc-grey: #8a8a8a;
   --color-search-bg: #4a7ab5; /* light ocean-blue — search input background */
-  --color-search-text: #ffffff; /* white — search input text & icons */
+  --color-search-text: #010f35; /* union-blue-950 — search input text & icons */
   --color-pill-bg: #012169; /* union-blue-900 — act tag pill background */
   --color-pill-bg-hover: #162d78; /* union-blue-700 — pill hover */
   --color-pill-text: #ffffff; /* white — pill text */
@@ -80,7 +80,8 @@
 [data-theme='light'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
   --color-bg-base: #ffffff; /* pure white — page/body background */
-  --color-bg-surface: #f8f8f8; /* union-white-50 — cards, wall items */
+  --bg-flag-pattern: url('/Uk_flag.svg');
+  --color-bg-surface: #eef1f8; /* union-blue-50 — cards, wall items */
   --color-bg-elevated: #f0f0f0; /* union-white-100 — modals, popovers */
   --color-bg-header: #f0f0f0; /* union-white-100 — header background in light theme */
   --color-bg-input: #f8f8f8; /* union-white-50 — form inputs */
