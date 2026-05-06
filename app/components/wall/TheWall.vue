@@ -238,7 +238,7 @@
         v-if="
           isActiveSearch && searchResultsContent.length === 0 && !hideNoContent
         "
-        message="No content available"
+        message="No results found"
         @clear-search="onClearSearch"
       />
     </section>

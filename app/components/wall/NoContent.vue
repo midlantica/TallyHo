@@ -1,10 +1,13 @@
 <template>
-  <div class="mt-20 flex flex-col items-center justify-center gap-4">
-    <h1 class="font-100 text-theme-body text-center text-xl">
+  <div class="mt-20 flex flex-col items-center justify-center gap-3">
+    <h1
+      class="font-300 text-center text-xl"
+      :class="isDark ? 'text-theme-body' : 'text-[#1a1a1a]'"
+    >
       {{ message }}
     </h1>
     <button
-      class="border-theme-border-subtle text-theme-body hover:bg-theme-overlay cursor-pointer! rounded-full border bg-transparent px-4 pt-0.5 pb-1 text-sm tracking-wider transition"
+      class="bg-union-blue-700 hover:bg-union-blue-600 cursor-pointer! rounded-full border-none px-6 py-2.5 text-base tracking-wider text-white transition"
       @click="$emit('clear-search')"
     >
       Clear Search
@@ -14,6 +17,7 @@
 
 <script setup>
   const props = defineProps({
-    message: { type: String, default: 'No content available' },
+    message: { type: String, default: 'No results found' },
   })
+  const { isDark } = useTheme()
 </script>

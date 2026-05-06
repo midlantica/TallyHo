@@ -17,8 +17,8 @@
 [data-theme='dark'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
   --color-bg-base: #010f35; /* union-blue-950 — page/body background */
-  --color-bg-surface: hsl(227 68% 25% / 1); /* cards, wall items */
-  --color-bg-elevated: #162d78; /* union-blue-700 — modals, popovers, footer, toasts */
+  --color-bg-surface: #dce6f5; /* powder-blue-200 — lighter cards, like light theme */
+  --color-bg-elevated: #dce6f5; /* powder-blue-200 — modals, popovers, footer, toasts */
   --color-bg-header: #162d78; /* union-blue-700 — dark header in dark theme */
   --color-bg-input: #5570bb; /* union-blue-400 — form inputs, lighter than body */
   --color-bg-overlay: #1f3d8f; /* union-blue-600 — hover overlays */
@@ -36,8 +36,8 @@
   --color-logo-npc-grey: #8a8a8a;
   --color-search-bg: #4a7ab5; /* light ocean-blue — search input background */
   --color-search-text: #010f35; /* union-blue-950 — search input text & icons */
-  --color-pill-bg: #012169; /* union-blue-900 — act tag pill background */
-  --color-pill-bg-hover: #162d78; /* union-blue-700 — pill hover */
+  --color-pill-bg: #85091a; /* union-red-700 — act tag pill background */
+  --color-pill-bg-hover: #620614; /* union-red-800 — pill hover */
   --color-pill-text: #ffffff; /* white — pill text */
   --color-pill-font-weight: 100;
   --color-text-subtle: #f5475a; /* union-red-400 — de-emphasized / tertiary */
@@ -48,8 +48,8 @@
   --color-border: transparent;
   --color-border-subtle: rgba(173, 186, 225, 0.2); /* union-blue-200 20% */
   --color-border-hover: rgba(207, 20, 43, 0.6); /* union-red 60% */
-  --color-share-btn-bg: #010f35; /* union-blue-950 */
-  --color-share-shelf-bg: #010f35; /* union-blue-950 */
+  --color-share-btn-bg: #3c4c77; /* mid-navy — share shelf bg in dark theme */
+  --color-share-shelf-bg: #3c4c77; /* mid-navy — share shelf bg in dark theme */
 
   /* ── Shadows ──────────────────────────────────────────── */
   --color-shadow-inset: #010f35; /* union-blue-950 */
@@ -79,10 +79,10 @@
 
 [data-theme='light'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
-  --color-bg-base: #ffffff; /* pure white — page/body background */
+  --color-bg-base: #9ab6e6; /* powder-blue-400 — page/body background */
   --bg-flag-pattern: url('/Uk_flag.svg');
-  --color-bg-surface: #eef1f8; /* union-blue-50 — cards, wall items */
-  --color-bg-elevated: #f0f0f0; /* union-white-100 — modals, popovers */
+  --color-bg-surface: #dce6f5; /* powder-blue-200 — cards, wall items (aerogramme paper) */
+  --color-bg-elevated: #dce6f5; /* powder-blue-200 — modals, popovers (matches card) */
   --color-bg-header: #f0f0f0; /* union-white-100 — header background in light theme */
   --color-bg-input: #f8f8f8; /* union-white-50 — form inputs */
   --color-bg-overlay: #e0e0e0; /* union-white-200 — hover overlays */
@@ -99,8 +99,8 @@
   --color-logo-npc-grey: #b0b0b0;
   --color-search-bg: #f8f8f8; /* union-white-50 — search input */
   --color-search-text: #012169; /* union-blue-900 — search input text & icons */
-  --color-pill-bg: #012169; /* union-blue-900 — act tag pill background */
-  --color-pill-bg-hover: #162d78; /* union-blue-700 — pill hover */
+  --color-pill-bg: #85091a; /* union-red-700 — act tag pill background */
+  --color-pill-bg-hover: #620614; /* union-red-800 — pill hover */
   --color-pill-text: #ffffff; /* white — pill text */
   --color-pill-font-weight: 300;
   --color-text-muted: #444444; /* union-white-700 — secondary text */
@@ -112,8 +112,8 @@
   --color-border: #e0e0e0; /* union-white-200 — card borders */
   --color-border-subtle: rgba(1, 33, 105, 0.12); /* union-blue-900 12% */
   --color-border-hover: #cf142b; /* union-red-500 — card hover border */
-  --color-share-btn-bg: #e0e0e0; /* union-white-200 */
-  --color-share-shelf-bg: #f0f0f0; /* union-white-100 */
+  --color-share-btn-bg: #8595c3; /* muted periwinkle-navy — share shelf bg in light theme */
+  --color-share-shelf-bg: #8595c3; /* muted periwinkle-navy — share shelf bg in light theme */
 
   /* ── Shadows ──────────────────────────────────────────── */
   --color-shadow-inset: transparent;

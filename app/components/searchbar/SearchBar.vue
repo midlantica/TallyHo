@@ -28,7 +28,7 @@
               @keydown.space.prevent="removeToken(idx)"
             >
               <span
-                class="group-hover:text-theme-body block align-middle leading-none font-(--color-pill-font-weight) whitespace-nowrap"
+                class="block align-middle leading-none font-(--color-pill-font-weight) whitespace-nowrap group-hover:text-white"
                 >{{ t }}</span
               >
               <button

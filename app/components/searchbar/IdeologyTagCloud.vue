@@ -25,11 +25,12 @@
   const byTerm = Object.fromEntries(acts.map((a) => [a.term, a]))
   const totalLimit = acts.length
 
-  const baseClasses = 'bg-union-blue-900 text-white hover:bg-union-blue-700'
+  const baseClasses =
+    'bg-union-red-700 text-white hover:bg-union-red-800 hover:text-white'
   const activeClasses = computed(() =>
     isDark.value
-      ? 'bg-union-blue-900 text-white ring-1 ring-white/80'
-      : 'bg-union-blue-900 text-white ring-1 ring-union-blue-950'
+      ? 'bg-union-red-700 text-white hover:text-white ring-2 ring-white/80'
+      : 'bg-union-red-900 text-white hover:text-white'
   )
 
   function classesFor(item) {

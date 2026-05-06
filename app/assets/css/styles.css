@@ -642,23 +642,97 @@ div > p:last-of-type {
   );
 }
 
-/* ── Dark theme: vertical gradient on wall panel cards ──────── */
+/* ── Dark theme: light powder-blue panels with charcoal text ── */
 :root .card,
 [data-theme='dark'] .card {
-  background-color: transparent;
-  background-image: linear-gradient(
-    to bottom,
-    hsl(227 68% 25% / 1) 0%,
-    hsl(227 68% 30% / 1) 100%
-  );
-  border-top: 1px solid hsl(227 68% 15% / 0.8) !important;
-}
-
-/* ── Light theme: soft union-blue-50 panels ─────────────────── */
-[data-theme='light'] .card {
-  background-color: #eef1f8 !important; /* union-blue-50 */
+  background-color: #dce6f5 !important; /* powder-blue-200 — matches light theme panels */
   background-image: none !important;
   border-top: 1px solid rgba(1, 33, 105, 0.12) !important;
+}
+
+/* Force charcoal text on dark theme cards */
+[data-theme='dark'] .card,
+[data-theme='dark'] .card * {
+  color: #1a1a1a !important;
+  font-weight: 200 !important;
+}
+
+/* Restore white count number inside like button on dark theme cards */
+[data-theme='dark'] .card [data-like-button='true'] span {
+  color: #ffffff !important;
+}
+
+/* Restore white count number inside like button on light theme (share shelf is dark) */
+[data-theme='light'] [data-like-button='true'] span,
+[data-theme='light'] .modal-frame [data-like-button='true'] span {
+  color: #ffffff !important;
+}
+
+/* ── Light theme: pale aerogramme-paper panels ───────────────── */
+[data-theme='light'] .card {
+  background-color: #dce6f5 !important; /* powder-blue-200 — aerogramme paper panels */
+  background-image: none !important;
+  border-top: 1px solid rgba(1, 33, 105, 0.12) !important;
+}
+
+/* ── Airmail diagonal stripe — red | white | blue | white ── */
+[data-theme='light'] .card::after,
+[data-theme='dark'] .card::after,
+:root .card::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  border-radius: 0 0 inherit inherit;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    -45deg,
+    #cf142b 0px,
+    #cf142b 6px,
+    #ffffff 6px,
+    #ffffff 12px,
+    #012169 12px,
+    #012169 18px,
+    #ffffff 18px,
+    #ffffff 24px
+  );
+}
+
+[data-theme='light'] .card,
+[data-theme='dark'] .card,
+:root .card {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 14px !important; /* stripe is 6px; 14px = 8px clearance above stripe */
+}
+
+/* ── Quote panels need more bottom padding — content sits close to stripe ── */
+[data-theme='light'] .card.quotePanel,
+[data-theme='dark'] .card.quotePanel,
+:root .card.quotePanel {
+  padding-bottom: 22px !important; /* stripe is 6px; 22px = 16px clearance above stripe */
+}
+
+[data-theme='light'] .modal-frame {
+  position: relative;
+  overflow: visible;
+}
+
+/* ── Extra bottom padding on modal cards to clear the airmail stripe ── */
+/* Apply to all themes — modal cards need more clearance than wall cards */
+[data-theme='light'] #modal-root .card,
+[data-theme='dark'] #modal-root .card,
+:root #modal-root .card {
+  padding-bottom: 22px !important; /* consistent clearance above 6px stripe */
+}
+
+/* ── No airmail stripe on the sharing shelf ── */
+[data-theme='light'] .shadow-share-shelf::after,
+[data-theme='light'] .shadow-share-shelf .card::after {
+  display: none !important;
 }
 
 /* ── Dark theme: search input text bolder and larger ────────── */

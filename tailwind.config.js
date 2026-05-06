@@ -89,6 +89,21 @@ export default {
           900: '#40040d',
           950: '#200206',
         },
+        // powder-blue: aerogramme paper scale — light sky blue tones
+        // 400 = #9ab6e6 (target card background colour)
+        'powder-blue': {
+          50:  '#f0f5fc',
+          100: '#dce8f7',
+          200: '#c4d8f2',
+          300: '#adc8ec',
+          400: '#9ab6e6', /* aerogramme paper — card bg */
+          500: '#7a9dd8',
+          600: '#5a83c8',
+          700: '#3f68b0',
+          800: '#2d4f8a',
+          900: '#1e3666',
+          950: '#111f40',
+        },
         // union-white: greyscale (white → black), 0 = pure white
         'union-white': {
           0:   '#ffffff',
