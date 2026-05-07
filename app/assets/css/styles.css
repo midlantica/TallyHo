@@ -1,39 +1,21 @@
+/* =============================================================================
+   BASE LAYER — Typography, resets, global defaults
+   ============================================================================= */
 @layer base {
-  /* Avoid forcing ultra-light 100 on every element; let headings & body specify explicitly. */
-  * {
-    /* font-weight: 100; */
-  }
-
   body {
     @apply font-200 font-sans;
     background-color: var(--color-bg-base);
     color: var(--color-text-body);
-    /* -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale; */
   }
 
-  /* Light theme: bump all copy to font-weight 200 */
-  [data-theme='light']:is(body, p, ul, li, ol, h1, h2, h3, h4, h5, h6) {
-    font-weight: 200;
-  }
-
-  .prose a,
-  a {
-    @apply font-100 underline;
-    color: var(--color-accent);
-  }
-  .prose a:hover,
-  a:hover {
-    color: var(--color-accent-hover);
-  }
-
+  /* Headings */
   h1,
   h2,
   h3,
   h4,
   h5,
   h6 {
-    @apply font-200 font-sans leading-normal tracking-wider text-pretty first:mt-0 last:mb-0;
+    @apply font-400 font-sans leading-normal tracking-wider text-pretty first:mt-0 last:mb-0;
     color: var(--color-text-heading);
   }
   h1 {
@@ -55,26 +37,26 @@
     @apply text-xs;
   }
 
+  /* Body copy */
   p,
   ul,
   li,
   ol {
-    @apply font-100 mt-0 mb-0 text-xl leading-normal tracking-wider last:mb-0 last:pb-0;
+    @apply font-100 mt-0 mb-0 tracking-wider;
+    font-size: 1.25rem;
+    line-height: 1.4;
   }
 
-  h2 + p {
-    @apply mb-2;
+  /* Links */
+  a {
+    @apply font-100 underline;
+    color: var(--color-accent);
+  }
+  a:hover {
+    color: var(--color-accent-hover);
   }
 
-  /* =====================================================================
-     GLOBAL PROSE VERTICAL RHYTHM
-
-     Provides proper typographic spacing for all markdown/prose content:
-     - Line-height (leading) is tighter than block spacing
-     - Paragraphs have clear bottom margin for visual separation
-     - Headings have generous top margin (section break) and smaller bottom
-     - Lists match paragraph rhythm
-     ===================================================================== */
+  /* Prose vertical rhythm */
   .prose h1 {
     @apply font-200 text-3xl;
     margin-top: 1.75em;
@@ -100,45 +82,38 @@
     margin-bottom: 0.15em;
     line-height: 1.3;
   }
-
-  /* First child in prose should not have top margin */
   .prose :first-child {
     margin-top: 0;
   }
-
+  .prose :last-child {
+    margin-bottom: 0;
+  }
   .prose p {
     margin-top: 0;
     margin-bottom: 0.75em;
     line-height: 1.5;
   }
-
   .prose ul,
   .prose ol {
     margin-top: 0;
     margin-bottom: 0.75em;
   }
-
   .prose li {
     margin-bottom: 0.2em;
     line-height: 1.5;
   }
-
   .prose li:last-child {
     margin-bottom: 0;
   }
-
   .prose blockquote {
     margin-top: 1em;
     margin-bottom: 1em;
     line-height: 1.5;
   }
-
   .prose hr {
     margin-top: 1.5em;
     margin-bottom: 1.5em;
   }
-
-  /* Adjacent heading pairs (e.g. h2 + h2) — collapse the gap */
   .prose h2 + h2 {
     margin-top: 0.5em;
   }
@@ -146,90 +121,32 @@
     @apply mb-3;
   }
 
-  /* Last child in prose should not add trailing space */
-  .prose :last-child {
-    margin-bottom: 0;
-  }
-
-  /* Ensure ALL text elements use font-weight 100 */
-  /* Remove universal !important weight forcing so browser can swap to loaded webfont weights */
-  .prose *,
-  .prose-invert *,
-  .prose-lg *,
-  .prose-sm *,
-  .prose-base *,
-  span,
-  div,
-  button,
-  input,
-  textarea,
-  label {
-    /* font-weight: 100 !important; */
-  }
+  /* Prose images */
   .prose img,
   .prose-invert img {
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
-    margin-block-start: 0 !important;
-    margin-block-end: 0 !important;
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
     max-width: 500px;
     max-height: 500px;
     height: auto;
     width: 100%;
     display: block;
-    margin-left: auto;
-    margin-right: auto;
-    /* Prevent CLS by reserving space with aspect-ratio */
     aspect-ratio: attr(width) / attr(height);
   }
-
-  /* Fallback aspect-ratio for content images only (not icons or UI images) */
   .prose img:not([width]):not([height]),
-  .prose-invert img:not([width]):not([height]),
-  .prose-lg img:not([width]):not([height]),
-  .prose-sm img:not([width]):not([height]),
-  .prose-base img:not([width]):not([height]) {
+  .prose-invert img:not([width]):not([height]) {
     aspect-ratio: 16 / 9;
   }
-  /*
-  .prose-base p > img {
-    display: block;
-    margin: 0 auto 0 !important;
-  }
-  */
   .prose-base p {
     margin-top: 0 !important;
     margin-bottom: 0.5rem !important;
     font-weight: 100 !important;
   }
-
-  /* Last child paragraphs should have no bottom spacing */
-  .prose p:last-child,
-  .prose-invert p:last-child,
-  .prose-lg p:last-child,
-  .prose-sm p:last-child,
-  .prose-base p:last-child,
-  p:last-child,
-  div p:last-child {
-    padding-bottom: 0 !important;
-    margin-bottom: 0 !important;
-  }
 }
 
-/* Additional utilities layer override for last paragraphs - must override **:mb-* classes */
-@layer utilities {
-  p:last-child,
-  div p:last-child,
-  section p:last-child,
-  article p:last-child,
-  * p:last-child {
-    padding-bottom: 0 !important;
-    margin-bottom: 0 !important;
-  }
-}
-
+/* =============================================================================
+   UTILITIES LAYER — helpers
+   ============================================================================= */
 @layer utilities {
   .line-clamp-1 {
     display: -webkit-box;
@@ -238,341 +155,197 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-
-  /* Nuclear option: Override ALL last-child paragraph margins with maximum specificity */
-  p:last-of-type,
-  div > p:last-of-type,
-  section > div > p:last-of-type,
-  .space-y-3 > p:last-child,
-  .space-y-4 > p:last-child,
-  [class*='space-y'] > p:last-child {
-    padding-bottom: 0 !important;
-    margin-bottom: 0 !important;
-  }
 }
 
-/* CRITICAL: Outside all layers for maximum specificity - overrides **:mb-* arbitrary variants */
+/* =============================================================================
+   GLOBAL RESETS — outside layers for max specificity
+   ============================================================================= */
+
+/* No text shadows anywhere */
+* {
+  text-shadow: none !important;
+}
+
+/* Last paragraphs: no trailing space */
 p:last-child,
 p:last-of-type,
-div p:last-child,
 div > p:last-child,
 div > p:last-of-type {
   padding-bottom: 0 !important;
   margin-bottom: 0 !important;
 }
 
-/* Custom Scrollbar Styling — dark theme default: white thumb */
+/* Pointer cursor on interactive wall panels */
+.card,
+.quotePanel,
+.postPanel,
+[role='button'],
+[role='button'] * {
+  cursor: pointer !important;
+}
+
+/* =============================================================================
+   SCROLLBARS
+   ============================================================================= */
 * {
   scrollbar-width: thin;
   scrollbar-color: white transparent;
 }
-
 *::-webkit-scrollbar {
   width: 12px;
 }
-
 *::-webkit-scrollbar-track {
   background: transparent;
 }
-
 *::-webkit-scrollbar-thumb {
   background-color: white;
   border-radius: 6px;
-  border: none;
 }
-
 *::-webkit-scrollbar-thumb:hover {
   background-color: #cccccc;
 }
 
-.about,
-.contact {
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    @apply font-300;
-    color: var(--color-text-heading);
-  }
+/* Light theme scrollbar */
+[data-theme='light'] * {
+  scrollbar-color: #012169 #e0e0e0;
+}
+[data-theme='light'] *::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+[data-theme='light'] *::-webkit-scrollbar-thumb {
+  background-color: #012169;
+}
+[data-theme='light'] *::-webkit-scrollbar-thumb:hover {
+  background-color: #162d78;
 }
 
-/* Light theme: override union-* headings to charcoal on About/Advertising pages.
-   These components use inline Tailwind classes like text-union-blue-200! which apply
-   color with !important, so we need to match or beat that specificity. */
-[data-theme='light'] body.about h1,
-[data-theme='light'] body.about h2,
-[data-theme='light'] body.about h3,
-[data-theme='light'] body.about h4,
-[data-theme='light'] body.about h5,
-[data-theme='light'] body.about h6,
-[data-theme='light'] body.advertising h1,
-[data-theme='light'] body.advertising h2,
-[data-theme='light'] body.advertising h3,
-[data-theme='light'] body.advertising h4,
-[data-theme='light'] body.advertising h5,
-[data-theme='light'] body.advertising h6 {
-  color: #012169 !important; /* union-blue-900 — dark blue headings in light mode */
-}
-
-/* Also override any element with union text color classes in light mode on these pages */
-[data-theme='light'] body.about .text-union-blue-100,
-[data-theme='light'] body.about .text-union-blue-200,
-[data-theme='light'] body.about .text-union-blue-300,
-[data-theme='light'] body.about .text-union-blue-400,
-[data-theme='light'] body.about .text-union-blue-500,
-[data-theme='light'] body.advertising .text-union-blue-100,
-[data-theme='light'] body.advertising .text-union-blue-200,
-[data-theme='light'] body.advertising .text-union-blue-300,
-[data-theme='light'] body.advertising .text-union-blue-400,
-[data-theme='light'] body.advertising .text-union-blue-500 {
-  color: #1a1a1a !important;
-}
-
-/* ============================================================================
-   PROSE OVERRIDES - MUST BE OUTSIDE @layer FOR PROPER SPECIFICITY
-   ============================================================================
-
-   The @tailwindcss/typography plugin generates .prose styles with :where()
-   selectors that have 0 specificity but are applied in a specific layer order.
-
-   To override these styles reliably:
-   1. Place overrides OUTSIDE of @layer blocks (higher specificity)
-   2. Match the :where() selector pattern exactly
-   3. Use !important only when absolutely necessary
-
-   Reference: https://tailwindcss.com/docs/typography-plugin
-   ========================================================================== */
-
-/* Override prose strong to use font-weight 300 instead of 600 */
-.prose
-  :where(strong):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
-  color: var(--tw-prose-bold);
+/* =============================================================================
+   PROSE OVERRIDES — outside @layer to beat :where() specificity
+   ============================================================================= */
+.prose :where(strong):not(:where([class~='not-prose'] *)) {
   font-weight: 300 !important;
 }
-
-/* Override prose links - custom dotted underline style */
-.prose :where(a):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(a):not(:where([class~='not-prose'] *)) {
   font-weight: 300 !important;
-  /* text-decoration: underline !important; */
-  text-decoration-color: #7f93cebd !important; /* union-blue-300 */
+  text-decoration-color: #7f93cebd !important;
   text-decoration-style: dotted !important;
   text-underline-offset: 4px !important;
 }
-
-/* Ensure link hover states work */
-.prose
-  :where(a):not(:where([class~='not-prose'], [class~='not-prose'] *)):hover {
-  color: #adbae1 !important; /* union-blue-200 */
+.prose :where(a):not(:where([class~='not-prose'] *)):hover {
+  color: #adbae1 !important;
 }
-
-/* =====================================================================
-   PROSE VERTICAL RHYTHM OVERRIDES (outside @layer for specificity)
-
-   These override the Tailwind Typography plugin's :where() defaults
-   to establish proper typographic spacing hierarchy:
-   - Leading (line-height) < paragraph spacing < heading top margin
-   ===================================================================== */
-.prose
-  :where(h1, h2, h3, h4, h5, h6):not(
-    :where([class~='not-prose'], [class~='not-prose'] *)
-  ) {
+.prose :where(h1, h2, h3, h4, h5, h6):not(:where([class~='not-prose'] *)) {
   margin-top: 1.75em;
   margin-bottom: 0.15em;
   line-height: 1.3;
 }
-
-.prose
-  :where(h3, h4, h5, h6):not(
-    :where([class~='not-prose'], [class~='not-prose'] *)
-  ) {
+.prose :where(h3, h4, h5, h6):not(:where([class~='not-prose'] *)) {
   margin-top: 1.5em;
-  margin-bottom: 0.15em;
 }
-
-.prose :where(p):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(p):not(:where([class~='not-prose'] *)) {
   margin-top: 0;
   margin-bottom: 0.75em;
   line-height: 1.5;
 }
-
-.prose
-  :where(ul, ol):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(ul, ol):not(:where([class~='not-prose'] *)) {
   margin-top: 0;
   margin-bottom: 0.75em;
 }
-
-.prose :where(li):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(li):not(:where([class~='not-prose'] *)) {
   margin-top: 0;
   margin-bottom: 0.2em;
   line-height: 1.5;
 }
-
-.prose
-  :where(blockquote):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(blockquote):not(:where([class~='not-prose'] *)) {
   margin-top: 1em;
   margin-bottom: 1em;
   line-height: 1.5;
 }
-
-.prose :where(hr):not(:where([class~='not-prose'], [class~='not-prose'] *)) {
+.prose :where(hr):not(:where([class~='not-prose'] *)) {
   margin-top: 1.5em;
   margin-bottom: 1.5em;
 }
-
-/* First child in prose should not have top margin */
 .prose > :first-child {
   margin-top: 0 !important;
 }
 
-/* Post modal content list styling is now handled in ModalPost.vue scoped styles */
+/* =============================================================================
+   CARD SYSTEM — airmail stripe + powder-blue background
+   ============================================================================= */
 
-/* =====================================================================
-   LIGHT THEME — WALL ITEM OVERRIDES
-   Outside @layer for maximum specificity over Tailwind utilities.
-   ===================================================================== */
-[data-theme='light'] .card {
-  box-shadow: none !important;
+/* All cards: powder-blue bg, no border, relative+overflow for stripe */
+.card {
+  position: relative;
+  overflow: hidden;
+  background-color: #dce6f5 !important;
+  background-image: none !important;
+  border: none !important;
 }
 
-/* Restore shadow-modal on the modal's top content panel in light mode.
-   The modal card sits inside #modal-root and casts a shadow onto the
-   SharingShelf section below it — this must be preserved in light mode. */
-[data-theme='light'] #modal-root .card {
+/* Airmail stripe rules are in airmail.css */
+
+/* Card text: charcoal body, union-blue headings, weight 200 */
+.card,
+.card *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) {
+  color: #1a1a1a !important;
+  font-weight: 200 !important;
+}
+.card :is(h1, h2, h3, h4, h5, h6) {
+  color: #012169 !important;
+  font-weight: 400 !important;
+}
+
+/* Like button count: always white */
+.card [data-like-button='true'] span,
+[data-like-button='true'] span {
+  color: #ffffff !important;
+}
+
+/* Light theme: wall item cards are hard white */
+[data-theme='light'] .card {
+  background-color: #ffffff !important;
+}
+
+/* Meme title label: powder-blue by default, hard white in light theme */
+.meme-title-label {
+  background-color: #dce6f5;
+}
+[data-theme='light'] .meme-title-label {
+  background-color: #ffffff !important;
+}
+
+/* Modal cards: shadow (overrides the no-hover rule above via higher specificity) */
+#modal-root .card {
   box-shadow: 0 6px 10px -3px black !important;
 }
 
-/* Force font-weight 200 on ALL descendants of .card in light mode.
-   Uses * to beat inline font-100 utility classes on h1/h2/p elements. */
-[data-theme='light'] .card *,
-[data-theme='light'] .card {
-  font-weight: 200 !important;
+/* Modal frame: overflow visible so close button can sit outside */
+.modal-frame {
+  position: relative;
+  overflow: visible;
 }
 
-/* =====================================================================
-   LIGHT THEME — MODAL TEXT
-   All modal content should be charcoal black.
-   We target specific text-bearing elements rather than a wildcard *
-   so the close button can manage its own color independently.
-   ===================================================================== */
-[data-theme='light'] .modal-frame p,
-[data-theme='light'] .modal-frame h1,
-[data-theme='light'] .modal-frame h2,
-[data-theme='light'] .modal-frame h3,
-[data-theme='light'] .modal-frame h4,
-[data-theme='light'] .modal-frame h5,
-[data-theme='light'] .modal-frame h6,
-[data-theme='light'] .modal-frame span,
-[data-theme='light'] .modal-frame li,
-[data-theme='light'] .modal-frame a,
-[data-theme='light'] .modal-frame blockquote,
-[data-theme='light'] .modal-frame label,
-[data-theme='light'] .modal-frame strong,
-[data-theme='light'] .modal-frame em,
-[data-theme='light'] .modal-frame div:not(.close-button) {
-  color: #1a1a1a !important;
-}
-
-/* =====================================================================
-   LIGHT THEME — ABOUT & ADVERTISING PAGES
-   Force all text to charcoal. These pages use hardcoded color utilities
-   (text-union-*, text-slate-*) so we override at the body class level.
-   ===================================================================== */
-[data-theme='light']
-  body.about
-  *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6),
-[data-theme='light']
-  body.advertising
-  *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) {
-  color: #1a1a1a !important;
-}
-
-/* =====================================================================
-   LIGHT THEME — CONTACT FORM INPUTS
-   bg-black/20 renders too dark on light backgrounds. Override to a
-   very light off-white so inputs look clean and readable.
-   Placeholder text also forced to charcoal.
-   ===================================================================== */
-[data-theme='light'] body.about input,
-[data-theme='light'] body.about textarea {
-  background-color: #f0efea !important;
-  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.08) !important;
-}
-[data-theme='light'] body.about input::placeholder,
-[data-theme='light'] body.about textarea::placeholder {
-  color: #1a1a1a !important;
-  opacity: 0.5;
-}
-
-/* Dark theme: force dark navy text in contact form inputs/textarea */
-[data-theme='dark'] body.about input,
-[data-theme='dark'] body.about textarea {
-  color: #010f35 !important; /* union-blue-950 — dark navy on medium blue bg */
-}
-[data-theme='dark'] body.about input::placeholder,
-[data-theme='dark'] body.about textarea::placeholder {
-  color: #010f35 !important;
-  opacity: 0.5;
-}
-
-/* =====================================================================
-   LIGHT THEME — SEARCH INPUT
-   Placeholder and typed text should be charcoal. Suggestion dropdown
-   items use hardcoded slate colors so override those too.
-   ===================================================================== */
-[data-theme='light'] #search-input::placeholder {
-  color: #1a1a1a !important;
-  opacity: 0.5;
+/* =============================================================================
+   SEARCH INPUT
+   ============================================================================= */
+#search-input {
+  font-weight: 400 !important;
+  font-size: 1.15rem !important;
 }
 [data-theme='light'] #search-input {
   color: #1a1a1a !important;
 }
-
-/* =====================================================================
-   LIGHT THEME — SCROLLBAR
-   In light mode, give the scrollbar track a pale grey background so it's
-   visible against the light page background.
-   ===================================================================== */
-[data-theme='light'] {
-  --scrollbar-track-bg: #e5e5e5; /* pale grey track */
+[data-theme='light'] #search-input::placeholder {
+  color: #1a1a1a !important;
+  opacity: 0.5;
 }
 
-[data-theme='light'] *::-webkit-scrollbar-track {
-  background: #e0e0e0; /* union-white-200 */
-}
-
-[data-theme='light'] * {
-  scrollbar-color: #012169 #e0e0e0; /* dark ocean-blue thumb on pale grey track */
-}
-
-[data-theme='light'] *::-webkit-scrollbar-thumb {
-  background-color: #012169; /* union-blue-900 */
-}
-
-[data-theme='light'] *::-webkit-scrollbar-thumb:hover {
-  background-color: #162d78; /* union-blue-700 — slightly lighter on hover */
-}
-
-/* =====================================================================
-   RAF ROUNDEL & UNION FLAG GRADIENTS
-   Inspired by WWII-era Spitfire markings.
-
-   Usage:
-     <div class="raf-roundel"></div>
-     <div class="raf-roundel-yellow"></div>
-     <div class="raf-stripe"></div>
-
-   Roundel colours (authentic):
-     Red:    #CF142B  (union-red-500)
-     White:  #FFFFFF
-     Blue:   #012169  (union-blue-900)
-     Yellow: #FFD700  (gold)
-   ===================================================================== */
-
-/* ── Standard RAF Roundel (Type B — red, white, blue) ─────── */
+/* =============================================================================
+   RAF ROUNDELS & UNION FLAG GRADIENTS
+   ============================================================================= */
 .raf-roundel {
   border-radius: 50%;
+  aspect-ratio: 1;
   background: radial-gradient(
     circle,
     #cf142b 0%,
@@ -582,12 +355,10 @@ div > p:last-of-type {
     #012169 48%,
     #012169 100%
   );
-  aspect-ratio: 1;
 }
-
-/* ── Type C1 Roundel (red, white, blue + yellow outer ring) ── */
 .raf-roundel-yellow {
   border-radius: 50%;
+  aspect-ratio: 1;
   background: radial-gradient(
     circle,
     #cf142b 0%,
@@ -599,10 +370,7 @@ div > p:last-of-type {
     #ffd700 72%,
     #ffd700 100%
   );
-  aspect-ratio: 1;
 }
-
-/* ── Union Flag Stripe — Vertical (red | white | blue columns) */
 .raf-stripe,
 .raf-stripe-vertical {
   background: linear-gradient(
@@ -615,8 +383,6 @@ div > p:last-of-type {
     #012169 100%
   );
 }
-
-/* ── Union Flag Stripe — Horizontal (red / white / blue rows) */
 .raf-stripe-horizontal {
   background: linear-gradient(
     to bottom,
@@ -628,8 +394,6 @@ div > p:last-of-type {
     #012169 100%
   );
 }
-
-/* ── Diagonal Union Flag Stripe (45deg — more flag-like) ───── */
 .raf-stripe-diagonal {
   background: repeating-linear-gradient(
     45deg,
@@ -640,114 +404,4 @@ div > p:last-of-type {
     #012169 40px,
     #012169 60px
   );
-}
-
-/* ── Dark theme: light powder-blue panels with charcoal text ── */
-:root .card,
-[data-theme='dark'] .card {
-  background-color: #dce6f5 !important; /* powder-blue-200 — matches light theme panels */
-  background-image: none !important;
-  border-top: 1px solid rgba(1, 33, 105, 0.12) !important;
-}
-
-/* Force charcoal text on dark theme cards */
-[data-theme='dark'] .card,
-[data-theme='dark'] .card * {
-  color: #1a1a1a !important;
-  font-weight: 200 !important;
-}
-
-/* Restore white count number inside like button on dark theme cards */
-[data-theme='dark'] .card [data-like-button='true'] span {
-  color: #ffffff !important;
-}
-
-/* Restore white count number inside like button on light theme (share shelf is dark) */
-[data-theme='light'] [data-like-button='true'] span,
-[data-theme='light'] .modal-frame [data-like-button='true'] span {
-  color: #ffffff !important;
-}
-
-/* ── Light theme: pale aerogramme-paper panels ───────────────── */
-[data-theme='light'] .card {
-  background-color: #dce6f5 !important; /* powder-blue-200 — aerogramme paper panels */
-  background-image: none !important;
-  border-top: 1px solid rgba(1, 33, 105, 0.12) !important;
-}
-
-/* ── Airmail diagonal stripe — red | white | blue | white ── */
-[data-theme='light'] .card::after,
-[data-theme='dark'] .card::after,
-:root .card::after {
-  content: '';
-  display: block;
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 6px;
-  border-radius: 0 0 inherit inherit;
-  pointer-events: none;
-  background: repeating-linear-gradient(
-    -45deg,
-    #cf142b 0px,
-    #cf142b 6px,
-    #ffffff 6px,
-    #ffffff 12px,
-    #012169 12px,
-    #012169 18px,
-    #ffffff 18px,
-    #ffffff 24px
-  );
-}
-
-[data-theme='light'] .card,
-[data-theme='dark'] .card,
-:root .card {
-  position: relative;
-  overflow: hidden;
-  padding-bottom: 14px !important; /* stripe is 6px; 14px = 8px clearance above stripe */
-}
-
-/* ── Quote panels need more bottom padding — content sits close to stripe ── */
-[data-theme='light'] .card.quotePanel,
-[data-theme='dark'] .card.quotePanel,
-:root .card.quotePanel {
-  padding-bottom: 22px !important; /* stripe is 6px; 22px = 16px clearance above stripe */
-}
-
-[data-theme='light'] .modal-frame {
-  position: relative;
-  overflow: visible;
-}
-
-/* ── Extra bottom padding on modal cards to clear the airmail stripe ── */
-/* Apply to all themes — modal cards need more clearance than wall cards */
-[data-theme='light'] #modal-root .card,
-[data-theme='dark'] #modal-root .card,
-:root #modal-root .card {
-  padding-bottom: 22px !important; /* consistent clearance above 6px stripe */
-}
-
-/* ── No airmail stripe on the sharing shelf ── */
-[data-theme='light'] .shadow-share-shelf::after,
-[data-theme='light'] .shadow-share-shelf .card::after {
-  display: none !important;
-}
-
-/* ── Dark theme: search input text bolder and larger ────────── */
-:root #search-input,
-[data-theme='dark'] #search-input {
-  font-weight: 400 !important;
-  font-size: 1.15rem !important;
-}
-
-/* ── Ensure pointer cursor on all wall panel wrappers ───────── */
-[role='button'],
-[role='button'] *,
-[role='button'] .card,
-.card,
-.quotePanel,
-.postPanel {
-  cursor: pointer !important;
 }

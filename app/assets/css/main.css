@@ -1,6 +1,7 @@
 @import './layers.css';
 @import './tailwind.css';
 @import './styles.css';
+@import './airmail.css';
 @import './scrollbar.css';
 @import './modal.css';
 @import './transitions.css';
@@ -81,8 +82,8 @@
   /* ── Base Backgrounds ─────────────────────────────────── */
   --color-bg-base: #9ab6e6; /* powder-blue-400 — page/body background */
   --bg-flag-pattern: url('/Uk_flag.svg');
-  --color-bg-surface: #dce6f5; /* powder-blue-200 — cards, wall items (aerogramme paper) */
-  --color-bg-elevated: #dce6f5; /* powder-blue-200 — modals, popovers (matches card) */
+  --color-bg-surface: #ffffff; /* hard white — cards, wall items in light theme */
+  --color-bg-elevated: #ffffff; /* hard white — modals, popovers in light theme */
   --color-bg-header: #f0f0f0; /* union-white-100 — header background in light theme */
   --color-bg-input: #f8f8f8; /* union-white-50 — form inputs */
   --color-bg-overlay: #e0e0e0; /* union-white-200 — hover overlays */

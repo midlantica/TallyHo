@@ -21,11 +21,14 @@
             />
             <div
               v-if="modalData?.bodyText && modalData.bodyText.trim() !== ''"
-              class="font-100 modal-scroll-area mt-2 min-h-0 w-full flex-1 overflow-y-auto px-2 text-center text-base leading-normal text-gray-300 sm:px-0 sm:text-lg"
+              class="modal-scroll-area mt-2 min-h-0 w-full flex-1 overflow-y-auto px-2 text-center sm:px-0"
             >
-              <div class="whitespace-pre-line">
+              <p
+                class="whitespace-pre-line"
+                style="font-size: 1.25rem; line-height: 1.4"
+              >
                 {{ modalData.bodyText }}
-              </div>
+              </p>
             </div>
           </div>
         </div>

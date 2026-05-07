@@ -3,8 +3,8 @@
   <div>
     <template v-if="meme && meme.image && slug">
       <div
-        class="card group relative isolate mx-auto h-full w-full cursor-pointer! overflow-hidden rounded-md p-3 transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
-        style="min-height: 200px; aspect-ratio: 1 / 1; contain: layout"
+        class="card group relative isolate mx-auto w-full cursor-pointer! overflow-hidden rounded-md"
+        style="aspect-ratio: 1 / 1; padding-bottom: 0 !important"
         @click="openModal"
       >
         <!-- Like button only -->
@@ -18,6 +18,7 @@
             @click.stop
           />
         </div>
+        <!-- Image fills entire card -->
         <UiImageWithSpinner
           :src="meme.image"
           :alt="imageAlt"
@@ -27,20 +28,26 @@
           width="1200"
           height="1200"
           decoding="async"
-          image-class="aspect-square h-full max-h-full min-h-0 w-full max-w-full min-w-0 rounded-md bg-black/40 object-contain"
+          image-class="h-full w-full object-cover"
+          class="absolute inset-0 h-full w-full"
           :spinner-size="32"
           @load="onImageLoad"
         />
-        <!-- Name label overlay -->
+        <!-- Name label overlaid at top of image -->
         <div
           v-if="meme.title"
-          class="pointer-events-none absolute right-0 bottom-0 left-0 rounded-b-md bg-gradient-to-t from-black/80 to-transparent px-2 pt-6 pb-2"
+          class="meme-title-label absolute top-0 right-0 left-0 z-10 px-3 py-2"
         >
-          <p
-            class="truncate text-center text-sm leading-tight font-semibold text-white drop-shadow-md"
+          <h2
+            class="truncate text-center text-[1.3rem] leading-tight tracking-[0.05rem] uppercase"
+            style="
+              font-family: 'Barlow Condensed';
+              font-weight: 400;
+              color: #012169;
+            "
           >
             {{ meme.title }}
-          </p>
+          </h2>
         </div>
       </div>
     </template>

@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="quote && quote.headings && quote.headings.length > 0 && slug"
-    class="card group quotePanel text-theme-body hover:bg-theme-surface relative isolate flex cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4 transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
+    class="card group quotePanel text-theme-body relative isolate flex cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4"
     style="min-height: 80px; contain: layout"
     @click="openModal"
   >
@@ -17,15 +17,15 @@
         @click.stop
       />
     </div>
-    <div class="my-auto flex flex-col flex-wrap gap-0.5">
-      <h1
-        class="font-100 inline-block align-baseline tracking-wide"
-        style="font-size: 1.25rem; line-height: 1.4"
-        v-html="formatQuote(quote.headings[0])"
-      ></h1>
+    <div class="my-auto flex flex-col flex-wrap gap-0">
       <p
-        class="font-100 text-theme-muted inline-block align-baseline tracking-wide"
-        style="font-size: 1.25rem; line-height: 1.4"
+        class="font-100 inline-block align-baseline tracking-wide"
+        style="font-size: 1.25rem; line-height: 1.4; color: #1a1a1a"
+        v-html="formatQuote(quote.headings[0])"
+      ></p>
+      <p
+        class="font-100 inline-block align-baseline tracking-wide"
+        style="font-size: 1.25rem; line-height: 1.4; color: #1a1a1a"
         v-if="quote.attribution"
         v-html="'— ' + (quote.attributionHtml || quote.attribution)"
       ></p>

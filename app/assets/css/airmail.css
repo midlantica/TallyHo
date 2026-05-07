@@ -1,0 +1,52 @@
+/* =============================================================================
+   AIRMAIL STRIPE — diagonal red/white/blue border stripe on cards
+   Inspired by airmail/aerogramme envelopes.
+
+   ── TWIDDLEABLE VARS ──────────────────────────────────────────────────────────
+   Angle:       -45deg  (try -30deg for shallow, -60deg for steep)
+   Stripe width: 6px    (increase for chunkier stripes, e.g. 8px or 10px)
+   Bar height:   6px    (height of the stripe bar at the bottom of the card)
+   ============================================================================= */
+
+:root {
+  --airmail-angle: -45deg; /* -45deg */
+  --airmail-stripe-width: 0.5rem; /* 6px */
+  --airmail-bar-height: 0.5rem; /* 6px */
+  --airmail-red: #de001a;
+  --airmail-blue: #0041da;
+  --airmail-white: hsl(60, 100%, 98%);
+}
+
+/* Airmail stripe via ::after pseudo-element on .card */
+.card::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--airmail-bar-height);
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    var(--airmail-angle),
+    var(--airmail-red) 0px,
+    var(--airmail-red) var(--airmail-stripe-width),
+    var(--airmail-white) var(--airmail-stripe-width),
+    var(--airmail-white) calc(var(--airmail-stripe-width) * 2),
+    var(--airmail-blue) calc(var(--airmail-stripe-width) * 2),
+    var(--airmail-blue) calc(var(--airmail-stripe-width) * 3),
+    var(--airmail-white) calc(var(--airmail-stripe-width) * 3),
+    var(--airmail-white) calc(var(--airmail-stripe-width) * 4)
+  );
+}
+
+/* Quote panels need extra bottom padding to clear the stripe */
+.card.quotePanel {
+  padding-bottom: 22px !important;
+}
+
+/* No stripe on the sharing shelf */
+.shadow-share-shelf::after,
+.shadow-share-shelf .card::after {
+  display: none !important;
+}

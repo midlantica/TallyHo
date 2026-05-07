@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="post && post.title && slug"
-    class="card group postPanel text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4 transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
+    class="card group postPanel text-theme-body relative isolate flex h-full cursor-pointer! flex-col gap-2 rounded-lg px-6 py-4"
   >
     <!-- Like button only -->
     <div class="absolute top-1 right-1 z-20">
@@ -19,8 +19,8 @@
     <div class="flex h-full flex-col gap-2 overflow-hidden">
       <!-- Header from first H2 -->
       <h2
-        class="font-300 text-theme-muted line-clamp-2 inline-block align-baseline tracking-wide"
-        style="font-size: 1.25rem; line-height: 1.4"
+        class="font-300 line-clamp-2 inline-block align-baseline tracking-[0.05rem]"
+        style="font-size: 1.25rem; line-height: 1.4; color: #012169"
       >
         {{ postHeader }}
       </h2>

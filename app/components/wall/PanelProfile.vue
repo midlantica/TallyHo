@@ -2,7 +2,7 @@
 <template>
   <div
     v-if="profile && profileName"
-    class="card group text-theme-body hover:bg-theme-surface relative isolate flex h-full cursor-pointer! flex-col rounded-lg transition-all duration-200 hover:[box-shadow:0_1px_0_0_rgba(255,255,255,0.45),0_3px_6px_0_rgba(255,255,255,0.18)]"
+    class="card group text-theme-body relative isolate flex h-full cursor-pointer! flex-col rounded-lg"
     @click="openModal"
   >
     <!-- Like button -->
@@ -37,8 +37,12 @@
       <div class="flex min-w-0 flex-1 flex-col justify-center gap-2">
         <!-- Profile Name -->
         <h2
-          class="text-theme-body line-clamp-1 text-[1.3rem] leading-[1.3rem] font-light tracking-[0.1rem] uppercase"
-          style="font-family: 'Barlow Condensed'"
+          class="line-clamp-1 text-[1.3rem] leading-tight tracking-[0.05rem] uppercase"
+          style="
+            font-family: 'Barlow Condensed';
+            font-weight: 400;
+            color: #012169;
+          "
         >
           {{ profileName }}
         </h2>

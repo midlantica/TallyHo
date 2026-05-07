@@ -132,8 +132,8 @@
 
   /* Default (Desktop) close button positioning - perched on top-right corner */
   .close-button-modal {
-    top: 0.5rem;
-    right: 0.5rem;
+    top: 0.6rem;
+    right: 0.6rem;
   }
 
   /* Default (Desktop) close button styling - with background, border, and transform */
@@ -210,5 +210,12 @@
       width: 100% !important;
       max-width: 100% !important;
     }
+  }
+
+  /* Light theme: ensure modal text is charcoal (not inherited white) */
+  [data-theme='light']
+    .modal-frame
+    :is(p, h1, h2, h3, h4, h5, h6, span, li, a, blockquote, label, strong, em) {
+    color: #1a1a1a !important;
   }
 </style>

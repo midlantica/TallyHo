@@ -37,13 +37,13 @@
 </script>
 
 <style scoped>
-  /* Dark mode (default): light grey at rest, near-white on hover. */
+  /* Dark mode (default): light grey at rest, charcoal black on hover. */
   .close-button {
     color: hsl(0 0% 65% / 1) !important;
   }
 
   .close-button:hover {
-    color: hsl(0 0% 95% / 1) !important;
+    color: hsl(0 0% 10% / 1) !important;
   }
 
   /* Light mode: override via :global so it beats the scoped !important above.

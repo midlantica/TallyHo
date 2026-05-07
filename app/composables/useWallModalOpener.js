@@ -50,11 +50,10 @@ export function useWallModalOpener({
       preModalUrl.value = `${window.location.pathname}${window.location.search}${window.location.hash}`
     }
 
-    // For profiles, determine the correct route prefix based on status
+    // For profiles, always use /profiles/ route
     let routeType = type
     if (type === 'profile') {
-      const status = data?.meta?.status || data?.status
-      routeType = status === 'hero' ? 'hero' : 'zero'
+      routeType = 'profiles'
     }
 
     // Keep path clean (omit query) so share URLs stay tidy.

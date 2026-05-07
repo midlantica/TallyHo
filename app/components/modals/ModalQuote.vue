@@ -8,18 +8,15 @@
           class="card shadow-modal bg-theme-elevated relative z-10 w-full max-w-200 min-w-1/2 rounded-none p-0 sm:rounded-lg sm:px-7 sm:py-6"
         >
           <div class="p-4 sm:p-0">
-            <h1
-              class="font-100 mb-0 text-xl leading-normal whitespace-pre-line text-shadow-xs sm:mb-2 sm:text-xl sm:leading-normal md:text-2xl"
-              style="color: white"
-            >
+            <p class="font-100 mb-1 text-2xl tracking-wide whitespace-pre-line">
               {{
                 modalData?.quoteText ||
                 (modalData?.headings && modalData.headings.join('\n\n')) ||
                 modalData?.title
               }}
-            </h1>
+            </p>
             <p
-              class="font-100 text-union-blue-200 mb-2 text-xl text-shadow-xs sm:text-2xl"
+              class="font-100 text-union-blue-200 mb-2 text-xl"
               v-html="
                 '— ' +
                 (modalData?.attributionHtml || modalData?.attribution || '')

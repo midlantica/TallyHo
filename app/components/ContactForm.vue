@@ -8,7 +8,7 @@
       method="POST"
       data-netlify="true"
       netlify-honeypot="bot-field"
-      class="space-y-4"
+      class="contact-form space-y-4"
     >
       <!-- Netlify Forms requirements -->
       <input type="hidden" name="form-name" value="contact" />
@@ -207,3 +207,28 @@
     }
   }
 </script>
+
+<style>
+  /* Light theme: warm off-white inputs with inset shadow */
+  [data-theme='light'] .contact-form input,
+  [data-theme='light'] .contact-form textarea {
+    background-color: #f0efea !important;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.08) !important;
+  }
+  [data-theme='light'] .contact-form input::placeholder,
+  [data-theme='light'] .contact-form textarea::placeholder {
+    color: #1a1a1a !important;
+    opacity: 0.5;
+  }
+
+  /* Dark theme: deep navy text on inputs */
+  [data-theme='dark'] .contact-form input,
+  [data-theme='dark'] .contact-form textarea {
+    color: #010f35 !important;
+  }
+  [data-theme='dark'] .contact-form input::placeholder,
+  [data-theme='dark'] .contact-form textarea::placeholder {
+    color: #010f35 !important;
+    opacity: 0.5;
+  }
+</style>
