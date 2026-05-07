@@ -137,11 +137,11 @@ export const useShareImageGenerator = () => {
       minFontSize,
       maxFontSize,
       '300',
-      '"Barlow Condensed", sans-serif',
+      '"BioRhyme", Georgia, serif',
       1.545 // Figma line-height ratio
     )
 
-    ctx.font = `300 ${optimal.fontSize}px "Barlow Condensed", sans-serif`
+    ctx.font = `300 ${optimal.fontSize}px "BioRhyme", Georgia, serif`
     ctx.fillStyle = '#FFFFFF'
     ctx.textAlign = 'center'
     ctx.textBaseline = 'top'

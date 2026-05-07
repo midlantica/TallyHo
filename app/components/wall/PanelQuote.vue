@@ -18,14 +18,8 @@
       />
     </div>
     <div class="my-auto flex flex-col flex-wrap gap-0">
+      <p v-html="formatQuote(quote.headings[0])"></p>
       <p
-        class="font-100 inline-block align-baseline tracking-wide"
-        style="font-size: 1.25rem; line-height: 1.4; color: #1a1a1a"
-        v-html="formatQuote(quote.headings[0])"
-      ></p>
-      <p
-        class="font-100 inline-block align-baseline tracking-wide"
-        style="font-size: 1.25rem; line-height: 1.4; color: #1a1a1a"
         v-if="quote.attribution"
         v-html="'— ' + (quote.attributionHtml || quote.attribution)"
       ></p>
@@ -59,12 +53,6 @@
   })
 
   const contentType = computed(() => 'political quote')
-
-  const quoteFontSize = '1.25rem' // Fixed 20px for consistent wall display
-
-  const attributionFontSize = '1.25rem' // Fixed 20px for consistent wall display
-
-  const quoteLineHeight = '1.4' // Fixed line height for consistent wall display
 
   function openModal() {
     // Emit event to parent to open modal

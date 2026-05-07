@@ -29,7 +29,8 @@ export default {
       },
       fontFamily: {
         helvetica: ['Helvetica', 'Arial', 'sans-serif'],
-        sans: ['Barlow Condensed', 'Arial', 'Helvetica', 'sans-serif'],
+        sans: ['BioRhyme', 'Georgia', 'serif'],
+        body: ['Laila', 'Georgia', 'serif'],
         mono: ['Fira Code', 'ui-monospace', 'SFMono-Regular'],
       },
       screens: {

@@ -36,14 +36,7 @@
       <!-- Text section (right) -->
       <div class="flex min-w-0 flex-1 flex-col justify-center gap-2">
         <!-- Profile Name -->
-        <h2
-          class="line-clamp-1 text-[1.3rem] leading-tight tracking-[0.05rem] uppercase"
-          style="
-            font-family: 'Barlow Condensed';
-            font-weight: 400;
-            color: #012169;
-          "
-        >
+        <h2 class="line-clamp-1">
           {{ profileName }}
         </h2>
 
@@ -189,8 +182,9 @@
   }
 
   .prose-bio :deep(p) {
-    font-size: 1.25rem;
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
     color: var(--color-text-body);
     margin: 0; /* Remove default paragraph margins */
   }

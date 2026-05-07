@@ -103,7 +103,7 @@ export function estimateFontSize(
  * @param {number} minSize
  * @param {number} maxSize
  * @param {string} fontWeight  - e.g. '300', 'bold'
- * @param {string} fontFamily  - e.g. 'Barlow Condensed, Arial, sans-serif'
+ * @param {string} fontFamily  - e.g. 'BioRhyme, Georgia, serif'
  * @param {number} [lineHeightMultiplier=1.47] - line-height as a multiple of font size
  * @returns {{ fontSize: number, lineHeight: number, lines: string[] }}
  */

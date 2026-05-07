@@ -14,7 +14,7 @@
   --airmail-bar-height: 0.5rem; /* 6px */
   --airmail-red: #de001a;
   --airmail-blue: #0041da;
-  --airmail-white: hsl(60, 100%, 98%);
+  --airmail-white: transparent;
 }
 
 /* Airmail stripe via ::after pseudo-element on .card */

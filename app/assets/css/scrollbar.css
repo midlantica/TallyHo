@@ -1,3 +1,42 @@
+/* =============================================================================
+   SCROLLBARS — Global defaults + component-specific overrides
+   ============================================================================= */
+
+/* --- Global default (all elements) --- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: white transparent;
+}
+*::-webkit-scrollbar {
+  width: 12px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: white;
+  border-radius: 6px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #cccccc;
+}
+
+/* Light theme global scrollbar */
+[data-theme='light'] * {
+  scrollbar-color: #012169 #e0e0e0;
+}
+[data-theme='light'] *::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+[data-theme='light'] *::-webkit-scrollbar-thumb {
+  background-color: #012169;
+}
+[data-theme='light'] *::-webkit-scrollbar-thumb:hover {
+  background-color: #162d78;
+}
+
+/* --- Component-specific scrollbars below --- */
+
 /* Custom Scrollbar - Responsive Alignment Fix */
 
 :root {

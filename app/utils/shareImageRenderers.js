@@ -11,7 +11,7 @@ import {
 } from '~/utils/canvasHelpers'
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-const FONT = 'Barlow Condensed, Arial, sans-serif'
+const FONT = 'BioRhyme, Georgia, serif'
 const COLOR_WHITE = '#FFFFFF'
 const COLOR_CYAN = '#6DD3FF'
 

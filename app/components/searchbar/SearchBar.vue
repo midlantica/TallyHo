@@ -691,6 +691,19 @@
 </script>
 
 <style scoped>
+  /* Search input typography */
+  #search-input {
+    font-weight: 400 !important;
+    font-size: 1.15rem !important;
+  }
+  [data-theme='light'] #search-input {
+    color: #1a1a1a !important;
+  }
+  [data-theme='light'] #search-input::placeholder {
+    color: #1a1a1a !important;
+    opacity: 0.5;
+  }
+
   @keyframes pillFlash {
     0% {
       background-color: rgba(255, 255, 255, 0.15);

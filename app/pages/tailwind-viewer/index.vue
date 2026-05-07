@@ -390,11 +390,11 @@
   // Font families (custom first, then a few core fallbacks)
   const fontFamilies = computed(() => {
     const ff = themeExtend.value.fontFamily || {}
-    const barlow = ff.Barlow || ff.barlow || ff['Barlow']
-    if (!barlow) return []
-    const stack = Array.isArray(barlow) ? barlow.join(', ') : String(barlow)
-    const first = Array.isArray(barlow) ? barlow[0] : stack.split(',')[0]
-    return [{ name: 'Barlow Condensed', stack, first }]
+    return Object.entries(ff).map(([name, value]) => {
+      const stack = Array.isArray(value) ? value.join(', ') : String(value)
+      const first = Array.isArray(value) ? value[0] : stack.split(',')[0].trim()
+      return { name, stack, first }
+    })
   })
   // Spacing scale (merge extend spacing + core subset via CSS vars fallback?) – we only have extend, so show if present else derive a common scale
   const otherCustom = computed(() => {

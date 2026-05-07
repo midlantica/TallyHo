@@ -5,10 +5,7 @@
     <h3 class="text-2xl leading-tight uppercase">
       <slot name="title">{{ title }}</slot>
     </h3>
-    <p
-      class="font-100 block w-full text-left text-lg last:pb-0"
-      style="color: var(--color-text-body)"
-    >
+    <p class="block w-full text-left last:pb-0">
       {{ description }}
     </p>
   </div>

@@ -1,9 +1,9 @@
 /* =============================================================================
-   BASE LAYER — Typography, resets, global defaults
+   TYPOGRAPHY — Base type, prose, and global resets
    ============================================================================= */
 @layer base {
   body {
-    @apply font-200 font-sans;
+    @apply font-300 font-body;
     background-color: var(--color-bg-base);
     color: var(--color-text-body);
   }
@@ -15,14 +15,16 @@
   h4,
   h5,
   h6 {
-    @apply font-400 font-sans leading-normal tracking-wider text-pretty first:mt-0 last:mb-0;
+    @apply font-400 font-sans text-pretty first:mt-0 last:mb-0;
     color: var(--color-text-heading);
+    letter-spacing: 0.02rem;
+    line-height: 1.3;
   }
   h1 {
     @apply text-2xl;
   }
   h2 {
-    @apply text-[1.3rem];
+    font-size: 1.2rem;
   }
   h3 {
     @apply text-[1.1rem];
@@ -42,14 +44,15 @@
   ul,
   li,
   ol {
-    @apply font-100 mt-0 mb-0 tracking-wider;
-    font-size: 1.25rem;
-    line-height: 1.4;
+    @apply font-body font-300 mt-0 mb-0;
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
   }
 
   /* Links */
   a {
-    @apply font-100 underline;
+    @apply font-body font-300 underline;
     color: var(--color-accent);
   }
   a:hover {
@@ -185,41 +188,6 @@ div > p:last-of-type {
 }
 
 /* =============================================================================
-   SCROLLBARS
-   ============================================================================= */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: white transparent;
-}
-*::-webkit-scrollbar {
-  width: 12px;
-}
-*::-webkit-scrollbar-track {
-  background: transparent;
-}
-*::-webkit-scrollbar-thumb {
-  background-color: white;
-  border-radius: 6px;
-}
-*::-webkit-scrollbar-thumb:hover {
-  background-color: #cccccc;
-}
-
-/* Light theme scrollbar */
-[data-theme='light'] * {
-  scrollbar-color: #012169 #e0e0e0;
-}
-[data-theme='light'] *::-webkit-scrollbar-track {
-  background: #e0e0e0;
-}
-[data-theme='light'] *::-webkit-scrollbar-thumb {
-  background-color: #012169;
-}
-[data-theme='light'] *::-webkit-scrollbar-thumb:hover {
-  background-color: #162d78;
-}
-
-/* =============================================================================
    PROSE OVERRIDES — outside @layer to beat :where() specificity
    ============================================================================= */
 .prose :where(strong):not(:where([class~='not-prose'] *)) {
@@ -267,141 +235,4 @@ div > p:last-of-type {
 }
 .prose > :first-child {
   margin-top: 0 !important;
-}
-
-/* =============================================================================
-   CARD SYSTEM — airmail stripe + powder-blue background
-   ============================================================================= */
-
-/* All cards: powder-blue bg, no border, relative+overflow for stripe */
-.card {
-  position: relative;
-  overflow: hidden;
-  background-color: #dce6f5 !important;
-  background-image: none !important;
-  border: none !important;
-}
-
-/* Airmail stripe rules are in airmail.css */
-
-/* Card text: charcoal body, union-blue headings, weight 200 */
-.card,
-.card *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) {
-  color: #1a1a1a !important;
-  font-weight: 200 !important;
-}
-.card :is(h1, h2, h3, h4, h5, h6) {
-  color: #012169 !important;
-  font-weight: 400 !important;
-}
-
-/* Like button count: always white */
-.card [data-like-button='true'] span,
-[data-like-button='true'] span {
-  color: #ffffff !important;
-}
-
-/* Light theme: wall item cards are hard white */
-[data-theme='light'] .card {
-  background-color: #ffffff !important;
-}
-
-/* Meme title label: powder-blue by default, hard white in light theme */
-.meme-title-label {
-  background-color: #dce6f5;
-}
-[data-theme='light'] .meme-title-label {
-  background-color: #ffffff !important;
-}
-
-/* Modal cards: shadow (overrides the no-hover rule above via higher specificity) */
-#modal-root .card {
-  box-shadow: 0 6px 10px -3px black !important;
-}
-
-/* Modal frame: overflow visible so close button can sit outside */
-.modal-frame {
-  position: relative;
-  overflow: visible;
-}
-
-/* =============================================================================
-   SEARCH INPUT
-   ============================================================================= */
-#search-input {
-  font-weight: 400 !important;
-  font-size: 1.15rem !important;
-}
-[data-theme='light'] #search-input {
-  color: #1a1a1a !important;
-}
-[data-theme='light'] #search-input::placeholder {
-  color: #1a1a1a !important;
-  opacity: 0.5;
-}
-
-/* =============================================================================
-   RAF ROUNDELS & UNION FLAG GRADIENTS
-   ============================================================================= */
-.raf-roundel {
-  border-radius: 50%;
-  aspect-ratio: 1;
-  background: radial-gradient(
-    circle,
-    #cf142b 0%,
-    #cf142b 28%,
-    #ffffff 28%,
-    #ffffff 48%,
-    #012169 48%,
-    #012169 100%
-  );
-}
-.raf-roundel-yellow {
-  border-radius: 50%;
-  aspect-ratio: 1;
-  background: radial-gradient(
-    circle,
-    #cf142b 0%,
-    #cf142b 22%,
-    #ffffff 22%,
-    #ffffff 38%,
-    #012169 38%,
-    #012169 72%,
-    #ffd700 72%,
-    #ffd700 100%
-  );
-}
-.raf-stripe,
-.raf-stripe-vertical {
-  background: linear-gradient(
-    to right,
-    #cf142b 0%,
-    #cf142b 33.33%,
-    #ffffff 33.33%,
-    #ffffff 66.66%,
-    #012169 66.66%,
-    #012169 100%
-  );
-}
-.raf-stripe-horizontal {
-  background: linear-gradient(
-    to bottom,
-    #cf142b 0%,
-    #cf142b 33.33%,
-    #ffffff 33.33%,
-    #ffffff 66.66%,
-    #012169 66.66%,
-    #012169 100%
-  );
-}
-.raf-stripe-diagonal {
-  background: repeating-linear-gradient(
-    45deg,
-    #cf142b 0px,
-    #cf142b 20px,
-    #ffffff 20px,
-    #ffffff 40px,
-    #012169 40px,
-    #012169 60px
-  );
 }

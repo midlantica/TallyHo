@@ -1,10 +1,7 @@
 <!-- components/ui/ScrollToTopButton.vue -->
 <template>
   <button
-    class="fixed right-3 bottom-3 z-50 flex h-[42px] w-[42px] cursor-pointer! items-center justify-center rounded-md shadow-lg transition-colors duration-200"
-    style="background-color: #a80d22; color: #ffffff"
-    onmouseover="this.style.backgroundColor = '#cf142b'"
-    onmouseout="this.style.backgroundColor = '#a80d22'"
+    class="bg-union-red-600 hover:bg-union-red-500 fixed right-3 bottom-3 z-50 flex h-[42px] w-[42px] cursor-pointer! items-center justify-center rounded-md text-white shadow-lg transition-colors duration-200"
     @click="scrollToTop"
     title="Scroll to top"
   >

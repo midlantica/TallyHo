@@ -18,10 +18,7 @@
 
     <div class="flex h-full flex-col gap-2 overflow-hidden">
       <!-- Header from first H2 -->
-      <h2
-        class="font-300 line-clamp-2 inline-block align-baseline tracking-[0.05rem]"
-        style="font-size: 1.25rem; line-height: 1.4; color: #012169"
-      >
+      <h2 class="line-clamp-2">
         {{ postHeader }}
       </h2>
 
@@ -175,8 +172,8 @@
 
   /* Post preview content styling */
   .post-preview-content {
-    font-size: 1.099688rem; /* 15% larger than 0.95625rem */
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.75;
     position: relative;
   }
 
@@ -189,8 +186,9 @@
   .post-preview-content :deep(p) {
     margin: 0;
     padding: 0;
-    line-height: 1.4;
-    font-size: 1.099688rem; /* 15% larger than 0.95625rem */
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
     color: var(--color-text-body);
   }
 
@@ -213,8 +211,9 @@
     margin-bottom: 0;
     margin-top: 0;
     padding-left: 0;
-    line-height: 1.4;
-    font-size: 1.099688rem; /* 15% larger than 0.95625rem */
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
     color: var(--color-text-body);
   }
 
@@ -236,8 +235,9 @@
     margin-bottom: 0;
     margin-top: 0;
     padding-left: 0;
-    line-height: 1.4;
-    font-size: 1.099688rem; /* 15% larger than 0.95625rem */
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
     color: var(--color-text-body);
   }
 

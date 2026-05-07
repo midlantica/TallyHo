@@ -9,7 +9,7 @@
         >
           <!-- Main content: image left, text right (stacks on mobile) -->
           <div
-            class="flex flex-col gap-3 text-center text-white sm:flex-row sm:gap-4 sm:text-left"
+            class="flex flex-col gap-3 text-center sm:flex-row sm:gap-4 sm:text-left"
           >
             <!-- Profile image (left on desktop, top on mobile) -->
             <div class="flex shrink-0 justify-center sm:justify-start">
@@ -25,13 +25,10 @@
 
             <!-- Text content (right on desktop, bottom on mobile) -->
             <div
-              class="flex min-w-0 flex-1 flex-col justify-center gap-2 text-white sm:gap-3"
+              class="flex min-w-0 flex-1 flex-col justify-center gap-2 sm:gap-3"
             >
               <!-- Profile Name -->
-              <h1
-                class="text-[1.3rem] leading-[1.3rem] font-light tracking-[0.1rem] text-white uppercase"
-                style="font-family: 'Barlow Condensed'"
-              >
+              <h1>
                 {{ profileName }}
               </h1>
 
@@ -265,8 +262,9 @@
   }
 
   .prose-bio :deep(p) {
-    font-size: 1.25rem;
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.75;
+    letter-spacing: 0.02rem;
     color: white;
     margin: 0; /* Remove default paragraph margins */
     text-wrap: pretty;
@@ -278,11 +276,5 @@
 
   .prose-bio :deep(strong) {
     font-weight: bold;
-  }
-
-  @media (min-width: 640px) {
-    .prose-bio :deep(p) {
-      font-size: 1.25rem;
-    }
   }
 </style>

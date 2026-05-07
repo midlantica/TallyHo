@@ -30,19 +30,24 @@ export default defineNuxtConfig({
     // by trying to connect to Netlify's edge functions runtime (ECONNREFUSED)
     ...(process.env.NODE_ENV === 'production' ? ['@netlify/nuxt'] : []),
   ],
-  // @nuxt/fonts — expand default weight range to include thin (100) and light (300)
-  // Default is "400 700" which misses the lighter weights we use throughout the site
+  // @nuxt/fonts — self-hosts fonts from Google at build/dev time
   // @ts-ignore - @nuxt/fonts augments NuxtConfig at runtime
   fonts: {
     defaults: {
-      weights: [100, 200, 300, 400, 500],
+      weights: [300, 400],
     },
     families: [
       {
-        name: 'Barlow Condensed',
+        name: 'BioRhyme',
         provider: 'google',
         global: true,
-        weights: [100, 200, 300, 400, 500],
+        weights: [400],
+      },
+      {
+        name: 'Laila',
+        provider: 'google',
+        global: true,
+        weights: [300],
       },
     ],
   },

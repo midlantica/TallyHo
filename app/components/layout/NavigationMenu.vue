@@ -102,24 +102,14 @@
     border-color: rgba(26, 26, 26, 0.15); /* charcoal 15% */
   }
 
-  /* Barlow Condensed font classes — weights must match their class names */
+  /* Laila font classes — body copy weights */
   .font-100 {
-    font-family:
-      'Barlow Condensed',
-      -apple-system,
-      BlinkMacSystemFont,
-      'Segoe UI',
-      sans-serif;
-    font-weight: 100;
+    font-family: 'Laila', Georgia, serif;
+    font-weight: 300;
   }
 
   .font-300 {
-    font-family:
-      'Barlow Condensed',
-      -apple-system,
-      BlinkMacSystemFont,
-      'Segoe UI',
-      sans-serif;
+    font-family: 'Laila', Georgia, serif;
     font-weight: 300;
   }
 </style>

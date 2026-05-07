@@ -38,14 +38,7 @@
           v-if="meme.title"
           class="meme-title-label absolute top-0 right-0 left-0 z-10 px-3 py-2"
         >
-          <h2
-            class="truncate text-center text-[1.3rem] leading-tight tracking-[0.05rem] uppercase"
-            style="
-              font-family: 'Barlow Condensed';
-              font-weight: 400;
-              color: #012169;
-            "
-          >
+          <h2 class="truncate text-center">
             {{ meme.title }}
           </h2>
         </div>

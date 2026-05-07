@@ -1,0 +1,65 @@
+/* =============================================================================
+   RAF ROUNDELS & UNION FLAG GRADIENTS
+   ============================================================================= */
+.raf-roundel {
+  border-radius: 50%;
+  aspect-ratio: 1;
+  background: radial-gradient(
+    circle,
+    #cf142b 0%,
+    #cf142b 28%,
+    #ffffff 28%,
+    #ffffff 48%,
+    #012169 48%,
+    #012169 100%
+  );
+}
+.raf-roundel-yellow {
+  border-radius: 50%;
+  aspect-ratio: 1;
+  background: radial-gradient(
+    circle,
+    #cf142b 0%,
+    #cf142b 22%,
+    #ffffff 22%,
+    #ffffff 38%,
+    #012169 38%,
+    #012169 72%,
+    #ffd700 72%,
+    #ffd700 100%
+  );
+}
+.raf-stripe,
+.raf-stripe-vertical {
+  background: linear-gradient(
+    to right,
+    #cf142b 0%,
+    #cf142b 33.33%,
+    #ffffff 33.33%,
+    #ffffff 66.66%,
+    #012169 66.66%,
+    #012169 100%
+  );
+}
+.raf-stripe-horizontal {
+  background: linear-gradient(
+    to bottom,
+    #cf142b 0%,
+    #cf142b 33.33%,
+    #ffffff 33.33%,
+    #ffffff 66.66%,
+    #012169 66.66%,
+    #012169 100%
+  );
+}
+.raf-stripe-diagonal {
+  background: repeating-linear-gradient(
+    45deg,
+    #cf142b 0px,
+    #cf142b 20px,
+    #ffffff 20px,
+    #ffffff 40px,
+    #012169 40px,
+    #012169 60px
+  );
+}
