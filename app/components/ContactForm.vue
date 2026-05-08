@@ -1,6 +1,6 @@
 <template>
   <div class="mb-12 py-5">
-    <h2 class="text-theme-body mb-6 text-3xl">Contact Us</h2>
+    <h2 class="text-theme-body mb-6">Contact Us</h2>
 
     <form
       @submit.prevent="handleSubmit"
@@ -221,9 +221,10 @@
     opacity: 0.5;
   }
 
-  /* Dark theme: deep navy text on inputs */
+  /* Dark theme: lighter sky-blue inputs with dark navy text */
   [data-theme='dark'] .contact-form input,
   [data-theme='dark'] .contact-form textarea {
+    background-color: #a8c4e8 !important;
     color: #010f35 !important;
   }
   [data-theme='dark'] .contact-form input::placeholder,

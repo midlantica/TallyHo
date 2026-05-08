@@ -5,7 +5,7 @@
         v-for="i in visibleTags"
         :key="i.term"
         type="button"
-        class="font-300 cursor-pointer! rounded-sm px-2 pt-[3px] pb-1 text-[.85rem] leading-tight tracking-wider whitespace-nowrap transition focus:outline-none"
+        class="font-300 cursor-pointer! rounded-sm px-2 pt-1 pb-0.5 text-xs leading-tight tracking-wider whitespace-nowrap uppercase transition focus:outline-none"
         :class="classesFor(i)"
         @click="emit('select', i.term)"
       >
@@ -26,11 +26,11 @@
   const totalLimit = acts.length
 
   const baseClasses =
-    'bg-union-red-700 text-white hover:bg-union-red-800 hover:text-white'
+    'bg-union-blue-400 text-white hover:bg-union-blue-600 hover:text-white'
   const activeClasses = computed(() =>
     isDark.value
-      ? 'bg-union-red-700 text-white hover:text-white ring-2 ring-white/80'
-      : 'bg-union-red-900 text-white hover:text-white'
+      ? 'bg-union-blue-400 text-white hover:text-white ring-1 ring-white/80'
+      : 'bg-union-blue-400 text-white hover:text-white'
   )
 
   function classesFor(item) {

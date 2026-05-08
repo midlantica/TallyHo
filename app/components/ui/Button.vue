@@ -5,7 +5,7 @@
     :to="to ? resolveRoute(to) : undefined"
     :type="to ? undefined : 'button'"
     @click="to ? undefined : $emit('click')"
-    class="font-400! flex items-center justify-center gap-1 tracking-wider uppercase transition-all duration-200"
+    class="font-400! flex items-center justify-center gap-1 font-sans tracking-wider uppercase transition-all duration-200"
     :class="[
       sizeClasses,
       variantClasses,

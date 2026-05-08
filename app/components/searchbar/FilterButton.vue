@@ -6,7 +6,7 @@
   >
     <button
       type="button"
-      class="text-theme-icon hover:text-theme-body flex items-center justify-center focus:outline-none"
+      class="text-theme-icon hover:text-theme-body flex items-center justify-center uppercase focus:outline-none"
       :aria-expanded="open ? 'true' : 'false'"
       aria-haspopup="menu"
       @click.stop="toggle()"

@@ -21,22 +21,22 @@
     line-height: 1.3;
   }
   h1 {
-    @apply text-2xl;
+    font-size: 1.75rem; /* ~28px — page title */
   }
   h2 {
-    font-size: 1.2rem;
+    font-size: 1.375rem; /* ~22px — section heading */
   }
   h3 {
-    @apply text-[1.1rem];
+    font-size: 1.15rem; /* ~18px — sub-section */
   }
   h4 {
-    @apply text-base;
+    font-size: 1rem; /* ~16px — minor heading */
   }
   h5 {
-    @apply text-sm;
+    @apply text-sm; /* ~14px */
   }
   h6 {
-    @apply text-xs;
+    @apply text-xs; /* ~12px */
   }
 
   /* Body copy */

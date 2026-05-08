@@ -18,9 +18,9 @@
 
     <div class="flex h-full flex-col gap-2 overflow-hidden">
       <!-- Header from first H2 -->
-      <h2 class="line-clamp-2">
+      <h3 class="line-clamp-2">
         {{ postHeader }}
-      </h2>
+      </h3>
 
       <!-- Body preview with markdown rendering (images filtered out) -->
       <div class="post-preview-content flex-1 overflow-hidden">
@@ -36,9 +36,9 @@
     class="card shadow-inset-card postPanel text-theme-body relative flex flex-col gap-2 rounded-lg px-5 py-4"
   >
     <div class="my-auto">
-      <h2 class="inline-block align-baseline">
+      <h3 class="inline-block align-baseline">
         {{ post?.title || '🚨 No post found!' }}
-      </h2>
+      </h3>
     </div>
   </div>
 </template>

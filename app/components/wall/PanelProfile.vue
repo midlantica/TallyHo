@@ -36,9 +36,9 @@
       <!-- Text section (right) -->
       <div class="flex min-w-0 flex-1 flex-col justify-center gap-2">
         <!-- Profile Name -->
-        <h2 class="line-clamp-1">
+        <h3 class="line-clamp-1">
           {{ profileName }}
-        </h2>
+        </h3>
 
         <!-- Bio text -->
         <div

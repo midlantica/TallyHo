@@ -10,7 +10,7 @@
       />
       <!-- Tokenized input with pills -->
       <div
-        class="font-100 ring-theme-border-subtle focus-within:ring-theme-border-subtle w-full rounded-[20px] bg-(--color-search-bg) px-9 py-[0.2rem] text-[1.02rem] leading-none tracking-wider ring-1 transition-all duration-200 outline-none focus-within:bg-(--color-search-bg) focus-within:ring-1 sm:text-[0.935rem]"
+        class="font-100 ring-theme-border-subtle focus-within:ring-theme-border-subtle w-full rounded-[20px] bg-(--color-search-bg) px-9 py-[0.2rem] text-xs leading-none tracking-wider ring-1 transition-all duration-200 outline-none focus-within:bg-(--color-search-bg) focus-within:ring-1"
         :style="{ color: 'var(--color-search-text)' }"
         @click="focusInnerInput"
       >
@@ -19,7 +19,7 @@
         >
           <template v-for="(t, idx) in tokens" :key="t + ':' + idx">
             <span
-              class="group inline-flex cursor-pointer! items-center gap-0.5 rounded-full bg-(--color-pill-bg) py-0.5 pr-2 pl-2.5 text-[.825rem] leading-none text-(--color-pill-text) transition-colors select-none hover:bg-(--color-pill-bg-hover) focus:outline-none"
+              class="group inline-flex cursor-pointer! items-center gap-0.25 rounded-full bg-(--color-pill-bg) py-0.5 pr-2 pl-2.5 text-xs leading-none text-(--color-pill-text) transition-colors select-none hover:bg-(--color-pill-bg-hover) focus:outline-none"
               :class="{ 'pill-flash': isFlashing(t) }"
               role="button"
               tabindex="0"
@@ -28,7 +28,7 @@
               @keydown.space.prevent="removeToken(idx)"
             >
               <span
-                class="block align-middle leading-none font-(--color-pill-font-weight) whitespace-nowrap group-hover:text-white"
+                class="block align-middle leading-none font-(--color-pill-font-weight) whitespace-nowrap uppercase group-hover:text-white"
                 >{{ t }}</span
               >
               <button
@@ -39,7 +39,7 @@
               >
                 <svg
                   viewBox="0 0 24 24"
-                  class="block h-[1.1rem] w-[1.1rem] align-middle leading-none"
+                  class="block h-[1rem] w-[1rem] align-middle leading-none"
                   fill="none"
                   stroke="currentColor"
                   :stroke-width="pillXStroke"
@@ -88,10 +88,8 @@
           @mouseenter="selectedSuggestionIndex = idx"
         >
           <div class="flex items-center justify-between">
-            <span class="font-100">{{ suggestion.term }}</span>
-            <span class="text-theme-icon text-xs capitalize">{{
-              suggestion.type
-            }}</span>
+            <span class="font-100 text-xs">{{ suggestion.term }}</span>
+            <span class="text-theme-icon text-xs">{{ suggestion.type }}</span>
           </div>
         </div>
       </div>
@@ -102,7 +100,7 @@
       >
         <client-only>
           <span
-            class="font-100 text-[.95rem] tracking-wider"
+            class="font-100 text-xs tracking-wider"
             :style="{ color: 'var(--color-search-text)' }"
             aria-label="Total results"
           >
@@ -694,7 +692,7 @@
   /* Search input typography */
   #search-input {
     font-weight: 400 !important;
-    font-size: 1.15rem !important;
+    font-size: 0.85rem !important;
   }
   [data-theme='light'] #search-input {
     color: #1a1a1a !important;
