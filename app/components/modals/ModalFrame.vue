@@ -215,7 +215,15 @@
   /* Light theme: ensure modal text is charcoal (not inherited white) */
   [data-theme='light']
     .modal-frame
-    :is(p, h1, h2, h3, h4, h5, h6, span, li, a, blockquote, label, strong, em) {
+    :is(p, span, li, a, blockquote, label, strong, em) {
     color: #1a1a1a !important;
+  }
+  /* Light theme: modal headings are union-blue-600 */
+  [data-theme='light'] .modal-frame :is(h1, h2, h3, h4, h5, h6) {
+    color: #1f3d8f !important;
+  }
+  /* Dark theme: modal headings are union-blue-600 */
+  [data-theme='dark'] .modal-frame :is(h1, h2, h3, h4, h5, h6) {
+    color: #1f3d8f !important;
   }
 </style>

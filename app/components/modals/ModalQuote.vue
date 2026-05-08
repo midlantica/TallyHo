@@ -8,7 +8,7 @@
           class="card shadow-modal bg-theme-elevated relative z-10 w-full max-w-200 min-w-1/2 rounded-none p-0 sm:rounded-lg sm:px-7 sm:py-6"
         >
           <div class="p-4 sm:p-0">
-            <p class="font-100 mb-1 text-2xl tracking-wide whitespace-pre-line">
+            <p class="font-100 mb-1 tracking-wide whitespace-pre-line">
               {{
                 modalData?.quoteText ||
                 (modalData?.headings && modalData.headings.join('\n\n')) ||
@@ -16,7 +16,7 @@
               }}
             </p>
             <p
-              class="font-100 text-union-blue-200 mb-2 text-xl"
+              class="font-100 text-union-blue-200 mb-2"
               v-html="
                 '— ' +
                 (modalData?.attributionHtml || modalData?.attribution || '')

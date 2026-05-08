@@ -33,14 +33,14 @@
 
   /* ── Text ─────────────────────────────────────────────── */
   --color-text-body: #d5ddf0; /* union-blue-100 — light navy tint body copy */
-  --color-text-heading: #eef1f8; /* union-blue-50 — near-white headings */
+  --color-text-heading: #1f3d8f; /* union-blue-600 — visible blue headings */
   --color-text-muted: #adbae1; /* union-blue-200 — muted secondary text */
   --color-logo-byline: #d5ddf0; /* union-blue-100 — logo byline */
   --color-logo-npc-grey: #8a8a8a;
   --color-search-bg: #a8c4e8; /* pale sky-blue — search input background, clearly lighter than pills */
   --color-search-text: #010f35; /* union-blue-950 — search input text & icons */
   --color-pill-bg: #5570bb; /* union-blue-400 — search token pill background */
-  --color-pill-bg-hover: #3d5299; /* union-blue-500 — pill hover */
+  --color-pill-bg-hover: #1f3d8f; /* union-blue-600 — pill hover / selected state */
   --color-pill-text: #ffffff; /* white — pill text */
   --color-pill-font-weight: 100;
   --color-text-subtle: #f5475a; /* union-red-400 — de-emphasized / tertiary */
@@ -103,7 +103,7 @@
   --color-search-bg: #f8f8f8; /* union-white-50 — search input */
   --color-search-text: #012169; /* union-blue-900 — search input text & icons */
   --color-pill-bg: #5570bb; /* union-blue-400 — search token pill background */
-  --color-pill-bg-hover: #3d5299; /* union-blue-500 — pill hover */
+  --color-pill-bg-hover: #1f3d8f; /* union-blue-600 — pill hover / selected state */
   --color-pill-text: #ffffff; /* white — pill text */
   --color-pill-font-weight: 300;
   --color-text-muted: #444444; /* union-white-700 — secondary text */

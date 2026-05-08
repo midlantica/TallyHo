@@ -28,9 +28,9 @@
               class="flex min-w-0 flex-1 flex-col justify-center gap-2 sm:gap-3"
             >
               <!-- Profile Name -->
-              <h1>
+              <h2>
                 {{ profileName }}
-              </h1>
+              </h2>
 
               <!-- Bio text -->
               <div v-if="modalData?.body" class="prose-bio text-white">

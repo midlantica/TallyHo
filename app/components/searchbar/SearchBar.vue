@@ -19,7 +19,7 @@
         >
           <template v-for="(t, idx) in tokens" :key="t + ':' + idx">
             <span
-              class="group inline-flex cursor-pointer! items-center gap-0.25 rounded-full bg-(--color-pill-bg) py-0.5 pr-2 pl-2.5 text-xs leading-none text-(--color-pill-text) transition-colors select-none hover:bg-(--color-pill-bg-hover) focus:outline-none"
+              class="group inline-flex cursor-pointer! items-center gap-0.25 rounded-full bg-(--color-pill-bg-hover) py-0.5 pr-2 pl-2.5 text-xs leading-none text-(--color-pill-text) transition-colors select-none hover:bg-(--color-pill-bg) focus:outline-none"
               :class="{ 'pill-flash': isFlashing(t) }"
               role="button"
               tabindex="0"
@@ -58,7 +58,7 @@
             id="search-input"
             name="q"
             aria-label="Search terms"
-            class="h-[1.6rem] min-w-[6ch] flex-1 bg-transparent pb-0.5 leading-[1.6rem] outline-none placeholder:opacity-50 focus:bg-transparent"
+            class="h-[1.6rem] min-w-[6ch] flex-1 bg-transparent pb-0.5 leading-[1.6rem] outline-none focus:bg-transparent"
             :style="{ color: 'var(--color-search-text)' }"
             :placeholder="tokens.length ? '' : 'Search...'"
             @blur="commitInputAsToken()"
@@ -694,12 +694,12 @@
     font-weight: 400 !important;
     font-size: 0.85rem !important;
   }
+  #search-input::placeholder {
+    color: var(--color-search-text) !important;
+    opacity: 1;
+  }
   [data-theme='light'] #search-input {
     color: #1a1a1a !important;
-  }
-  [data-theme='light'] #search-input::placeholder {
-    color: #1a1a1a !important;
-    opacity: 0.5;
   }
 
   @keyframes pillFlash {

@@ -27,14 +27,11 @@
 
   const baseClasses =
     'bg-union-blue-400 text-white hover:bg-union-blue-600 hover:text-white'
-  const activeClasses = computed(() =>
-    isDark.value
-      ? 'bg-union-blue-400 text-white hover:text-white ring-1 ring-white/80'
-      : 'bg-union-blue-400 text-white hover:text-white'
-  )
+  const activeClasses =
+    'bg-union-blue-600 text-white hover:bg-union-blue-700 hover:text-white'
 
   function classesFor(item) {
-    return isActive(item.term) ? activeClasses.value : baseClasses
+    return isActive(item.term) ? activeClasses : baseClasses
   }
 
   function loadPopularity() {
