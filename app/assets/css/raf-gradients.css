@@ -1,17 +1,26 @@
 /* =============================================================================
    RAF ROUNDELS & UNION FLAG GRADIENTS
    ============================================================================= */
+
+/* ── Colour vars — alias the Tailwind palette tokens ─────────────────────── */
+:root {
+  --raf-red: var(--color-union-red-500); /* #cf142b — exact flag red */
+  --raf-white: #ffffff;
+  --raf-blue: var(--color-union-blue-900); /* #012169 — exact flag blue */
+  --raf-yellow: #ffd700;
+}
+
 .raf-roundel {
   border-radius: 50%;
   aspect-ratio: 1;
   background: radial-gradient(
     circle,
-    #cf142b 0%,
-    #cf142b 28%,
-    #ffffff 28%,
-    #ffffff 48%,
-    #012169 48%,
-    #012169 100%
+    var(--raf-red) 0%,
+    var(--raf-red) 28%,
+    var(--raf-white) 28%,
+    var(--raf-white) 48%,
+    var(--raf-blue) 48%,
+    var(--raf-blue) 100%
   );
 }
 .raf-roundel-yellow {
@@ -19,47 +28,47 @@
   aspect-ratio: 1;
   background: radial-gradient(
     circle,
-    #cf142b 0%,
-    #cf142b 22%,
-    #ffffff 22%,
-    #ffffff 38%,
-    #012169 38%,
-    #012169 72%,
-    #ffd700 72%,
-    #ffd700 100%
+    var(--raf-red) 0%,
+    var(--raf-red) 22%,
+    var(--raf-white) 22%,
+    var(--raf-white) 38%,
+    var(--raf-blue) 38%,
+    var(--raf-blue) 72%,
+    var(--raf-yellow) 72%,
+    var(--raf-yellow) 100%
   );
 }
 .raf-stripe,
 .raf-stripe-vertical {
   background: linear-gradient(
     to right,
-    #cf142b 0%,
-    #cf142b 33.33%,
-    #ffffff 33.33%,
-    #ffffff 66.66%,
-    #012169 66.66%,
-    #012169 100%
+    var(--raf-red) 0%,
+    var(--raf-red) 33.33%,
+    var(--raf-white) 33.33%,
+    var(--raf-white) 66.66%,
+    var(--raf-blue) 66.66%,
+    var(--raf-blue) 100%
   );
 }
 .raf-stripe-horizontal {
   background: linear-gradient(
     to bottom,
-    #cf142b 0%,
-    #cf142b 33.33%,
-    #ffffff 33.33%,
-    #ffffff 66.66%,
-    #012169 66.66%,
-    #012169 100%
+    var(--raf-red) 0%,
+    var(--raf-red) 33.33%,
+    var(--raf-white) 33.33%,
+    var(--raf-white) 66.66%,
+    var(--raf-blue) 66.66%,
+    var(--raf-blue) 100%
   );
 }
 .raf-stripe-diagonal {
   background: repeating-linear-gradient(
     45deg,
-    #cf142b 0px,
-    #cf142b 20px,
-    #ffffff 20px,
-    #ffffff 40px,
-    #012169 40px,
-    #012169 60px
+    var(--raf-red) 0px,
+    var(--raf-red) 20px,
+    var(--raf-white) 20px,
+    var(--raf-white) 40px,
+    var(--raf-blue) 40px,
+    var(--raf-blue) 60px
   );
 }
