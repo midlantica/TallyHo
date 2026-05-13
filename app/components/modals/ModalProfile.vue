@@ -160,7 +160,7 @@
         .replace(/\./g, '')
         .replace(/ /g, '-')
         .toLowerCase()
-      return `/profiles/acts/${normalized}.jpg`
+      return `/profiles/${normalized}.webp`
     }
 
     return ''

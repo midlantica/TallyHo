@@ -33,7 +33,7 @@
 
   /* ── Text ─────────────────────────────────────────────── */
   --color-text-body: #d5ddf0; /* union-blue-100 — light navy tint body copy */
-  --color-text-heading: #1f3d8f; /* union-blue-600 — visible blue headings */
+  --color-text-heading: #adbae1; /* union-blue-200 — headings on dark bg */
   --color-text-muted: #adbae1; /* union-blue-200 — muted secondary text */
   --color-logo-byline: #d5ddf0; /* union-blue-100 — logo byline */
   --color-logo-npc-grey: #8a8a8a;
@@ -137,6 +137,12 @@
   --medium: var(--color-accent);
   --light: var(--color-accent-light);
   --accent: var(--color-accent);
+}
+
+/* ── Root font size — all rem values scale from here ─────── */
+/* Browser default is 16px; 80% = 12.8px (≈ 20% smaller across the board) */
+html {
+  font-size: 12px;
 }
 
 /* Avoid transition flickers during first paint */

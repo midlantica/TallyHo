@@ -8,12 +8,13 @@
     <svg
       viewBox="0 0 24 24"
       :class="iconClass"
-      fill="currentColor"
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
       aria-hidden="true"
     >
-      <path
-        d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"
-      />
+      <line x1="6" y1="6" x2="18" y2="18" class="close-line" />
+      <line x1="18" y1="6" x2="6" y2="18" class="close-line" />
     </svg>
   </button>
 </template>
@@ -37,28 +38,38 @@
 </script>
 
 <style scoped>
-  /* Dark mode (default): light grey at rest, charcoal black on hover. */
+  /* Dark mode (default): dark charcoal X at rest */
   .close-button {
-    color: hsl(0 0% 65% / 1) !important;
+    color: hsl(0 0% 18% / 1) !important;
   }
 
   .close-button:hover {
-    color: hsl(0 0% 10% / 1) !important;
+    color: hsl(0 0% 5% / 1) !important;
   }
 
-  /* Light mode: override via :global so it beats the scoped !important above.
-     The [data-theme] attribute selector adds specificity to beat the scoped rule. */
+  /* Light mode: same dark X, slightly deeper on hover */
   :global([data-theme='light'] .close-button) {
-    color: hsl(0 0% 55% / 1) !important;
+    color: hsl(0 0% 18% / 1) !important;
   }
 
   :global([data-theme='light'] .close-button:hover) {
-    color: hsl(0 0% 15% / 1) !important;
+    color: hsl(0 0% 5% / 1) !important;
   }
 
   /* The SVG icon inherits color from the button via currentColor */
   .close-icon {
     color: inherit;
+  }
+
+  /* Thin X lines at rest */
+  .close-line {
+    stroke-width: 1.5;
+    transition: stroke-width 120ms ease;
+  }
+
+  /* Slightly thicker on hover — target via parent button hover */
+  .close-button:hover .close-line {
+    stroke-width: 2.5;
   }
 
   /* Explicit border styling for larger screens */

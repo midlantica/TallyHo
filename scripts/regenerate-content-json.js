@@ -38,7 +38,7 @@ function processMarkdownFiles(contentDir, outputFile) {
   }
 
   const markdownFiles = getAllMarkdownFiles(fullPath)
-  const contentType = contentDir.split('/')[1] // grifts, memes, quotes, ads
+  const contentType = contentDir.split('/')[1] // memes, quotes, posts
 
   for (const filePath of markdownFiles) {
     try {
@@ -48,45 +48,23 @@ function processMarkdownFiles(contentDir, outputFile) {
       const file = path.basename(filePath)
       const slug = file.replace('.md', '')
 
-      // Special handling for ads
-      if (contentType === 'ads') {
-        // Map old size values to new ones
-        let size = parsed.data.size || 'square'
-        if (size === 'small') size = 'square'
-        if (size === 'large') size = 'horizontal'
-
-        files.push({
-          id: parsed.data.id || slug,
-          title: parsed.data.title || 'Advertisement',
-          type: parsed.data.type || 'grift',
-          size: size,
-          advertiser: parsed.data.advertiser || 'Demo Advertiser',
-          campaign: parsed.data.campaign || 'Test Campaign',
-          link: parsed.data.link || '#',
-          image: parsed.data.image || `/ads/${slug}.png`,
-          frequency: parsed.data.frequency || 10,
-          active: parsed.data.active !== false,
-          body: parsed.content || '',
-        })
-      } else {
-        // Extract image from frontmatter or from first ![alt](src) in body
-        let image = parsed.data.image || ''
-        if (!image) {
-          const imgMatch = parsed.content.match(/!\[.*?\]\((.*?)\)/)
-          if (imgMatch) image = imgMatch[1]
-        }
-
-        files.push({
-          _path: `/${contentType}/${slug}`,
-          title:
-            parsed.data.title || parsed.data.grift || slug.replace(/-/g, ' '),
-          grift:
-            parsed.data.grift || parsed.data.title || slug.replace(/-/g, ' '),
-          decode: parsed.data.decode || '',
-          image: image || '',
-          body: parsed.content || '',
-        })
+      // Extract image from frontmatter or from first ![alt](src) in body
+      let image = parsed.data.image || ''
+      if (!image) {
+        const imgMatch = parsed.content.match(/!\[.*?\]\((.*?)\)/)
+        if (imgMatch) image = imgMatch[1]
       }
+
+      files.push({
+        _path: `/${contentType}/${slug}`,
+        title:
+          parsed.data.title || parsed.data.grift || slug.replace(/-/g, ' '),
+        grift:
+          parsed.data.grift || parsed.data.title || slug.replace(/-/g, ' '),
+        decode: parsed.data.decode || '',
+        image: image || '',
+        body: parsed.content || '',
+      })
     } catch (error) {
       console.warn(
         `⚠️  Skipping ${path.relative(process.cwd(), filePath)}: ${error.message}`
@@ -101,26 +79,18 @@ function processMarkdownFiles(contentDir, outputFile) {
 }
 
 // Regenerate all content JSON files
-const griftsCount = processMarkdownFiles(
-  'content/grifts',
-  'content-grifts.json'
-)
 const memesCount = processMarkdownFiles('content/memes', 'content-memes.json')
 const quotesCount = processMarkdownFiles(
   'content/quotes',
   'content-quotes.json'
 )
-const adsCount = processMarkdownFiles('content/ads', 'content-ads.json')
 const postsCount = processMarkdownFiles('content/posts', 'content-posts.json')
 
-const totalCount =
-  griftsCount + memesCount + quotesCount + adsCount + postsCount
+const totalCount = memesCount + quotesCount + postsCount
 
 console.log('Generated JSON content in public/:')
-console.log(`Grifts: ${griftsCount},`)
 console.log(`Memes: ${memesCount},`)
 console.log(`Quotes: ${quotesCount},`)
-console.log(`Ads: ${adsCount},`)
 console.log(`Posts: ${postsCount}`)
 console.log(`\n📊 Total items: ${totalCount}`)
 console.log('\nContent JSON files regenerated successfully!\n')

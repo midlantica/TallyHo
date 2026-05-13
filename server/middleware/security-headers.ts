@@ -2,7 +2,6 @@ export default defineEventHandler((event) => {
   // Don't apply security headers to static assets
   const path = event.node.req.url || ''
   if (
-    path.startsWith('/ads/') ||
     path.startsWith('/_nuxt/') ||
     path.startsWith('/memes/') ||
     path.startsWith('/profiles/')
