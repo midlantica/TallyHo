@@ -22,6 +22,10 @@ logs
 .idea
 dist
 
+# Generated output files (not source)
+.eslint-results.json
+.tailwind-resolved.json
+
 # Local env files
 .env
 .env.*
