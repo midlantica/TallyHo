@@ -9,7 +9,7 @@
         v-if="isMenuOpen"
         @click.stop
         :class="[
-          'nav-dropdown absolute top-full right-0 z-1500 mt-1 rounded-md border py-0 shadow-[0_8px_30px_rgb(0,0,0,0.6)] backdrop-blur-md',
+          'nav-dropdown absolute top-full right-0 z-1500 mt-1 rounded-md border py-0 shadow-[0_8px_30px_oklch(0%_0_0_/_0.6)] backdrop-blur-md',
           isDark ? 'nav-dropdown--dark' : 'nav-dropdown--light',
         ]"
       >
@@ -93,13 +93,13 @@
   /* Dark mode */
   .nav-dropdown--dark {
     background-color: #0f172a; /* slate-900 */
-    border-color: rgb(71 85 105 / 0.5); /* slate-600/50 */
+    border-color: oklch(43% 0.03 255 / 0.5); /* slate-600/50 */
   }
 
   /* Light mode: cream/off-white background, charcoal border */
   .nav-dropdown--light {
     background-color: #fdfdf8; /* cream-bright white */
-    border-color: rgba(26, 26, 26, 0.15); /* charcoal 15% */
+    border-color: oklch(10% 0 0 / 0.15); /* charcoal 15% */
   }
 
   /* Laila font classes — body copy weights */

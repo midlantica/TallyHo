@@ -142,8 +142,8 @@
     border-style: solid !important;
     border-width: 1px !important;
     border-color: transparent !important;
-    border-top-color: rgb(
-      0 137 204 / 0.3
+    border-top-color: oklch(
+      52% 0.13 240 / 0.3
     ) !important; /* union-blue-600/30 to match card */
     transform: translate(50%, -50%) !important; /* Position outside corner */
   }
@@ -163,7 +163,7 @@
   }
 
   .modal-overlay {
-    background-color: rgba(0, 0, 0, 0.8);
+    background-color: oklch(0% 0 0 / 0.8);
     transition: background-color 300ms ease-out;
   }
 
@@ -216,14 +216,14 @@
   [data-theme='light']
     .modal-frame
     :is(p, span, li, a, blockquote, label, strong, em) {
-    color: #1a1a1a !important;
+    color: var(--color-text-body) !important;
   }
   /* Light theme: modal headings are union-blue-600 */
   [data-theme='light'] .modal-frame :is(h1, h2, h3, h4, h5, h6) {
-    color: #1f3d8f !important;
+    color: var(--color-bg-overlay) !important;
   }
   /* Dark theme: modal headings are union-blue-600 */
   [data-theme='dark'] .modal-frame :is(h1, h2, h3, h4, h5, h6) {
-    color: #1f3d8f !important;
+    color: var(--color-bg-overlay) !important;
   }
 </style>

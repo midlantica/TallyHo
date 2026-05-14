@@ -200,7 +200,7 @@ div > p:last-of-type {
   text-underline-offset: 4px !important;
 }
 .prose :where(a):not(:where([class~='not-prose'] *)):hover {
-  color: #adbae1 !important;
+  color: var(--color-text-heading) !important;
 }
 .prose :where(h1, h2, h3, h4, h5, h6):not(:where([class~='not-prose'] *)) {
   margin-top: 1.75em;

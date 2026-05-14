@@ -21,7 +21,7 @@
             :class="[
               'h-6 w-6',
               refreshing
-                ? 'animate-spin drop-shadow-[0_0_10px_rgba(94,234,212,0.7)]'
+                ? 'animate-spin drop-shadow-[0_0_10px_oklch(85%_0.12_192_/_0.7)]'
                 : '',
             ]"
             aria-hidden="true"

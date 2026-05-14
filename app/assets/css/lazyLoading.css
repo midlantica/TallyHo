@@ -1,6 +1,11 @@
 /* Lazy loading image styles */
 .lazy-loading {
-  background: linear-gradient(90deg, #374151 25%, #4b5563 50%, #374151 75%);
+  background: linear-gradient(
+    90deg,
+    oklch(30% 0.02 248) 25%,
+    oklch(37% 0.02 248) 50%,
+    oklch(30% 0.02 248) 75%
+  ); /* slate-700/600 shimmer */
   background-size: 200% 100%;
   animation: loading-shimmer 1.5s infinite;
 }
@@ -11,7 +16,7 @@
 }
 
 .lazy-error {
-  background-color: #374151;
+  background-color: oklch(30% 0.02 248); /* slate-700 */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -19,7 +24,7 @@
 
 .lazy-error::after {
   content: 'Image failed to load';
-  color: #9ca3af;
+  color: oklch(72% 0.01 248); /* slate-400 */
   font-size: 0.875rem;
   text-align: center;
 }

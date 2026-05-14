@@ -24,12 +24,16 @@
   @reference '../../assets/css/main.css';
   .pill-btn {
     @apply font-100 tran outline: none flex cursor-pointer! items-center justify-between gap-1 rounded-md px-3 pt-[.2rem] pb-[0.3rem] text-base tracking-wider uppercase;
-    background-color: #012169; /* union-blue-900 — unselected default */
-    color: #ffffff !important;
+    background-color: var(
+      --color-text-heading
+    ); /* union-blue-900 — unselected default */
+    color: var(--color-pill-text) !important;
   }
   .pill-btn:hover {
-    background-color: #162d78; /* union-blue-700 — lighter on hover */
-    color: #ffffff !important;
+    background-color: var(
+      --color-bg-header
+    ); /* union-blue-700 — lighter on hover */
+    color: var(--color-pill-text) !important;
   }
   .pill-btn:focus {
     outline: none;
@@ -52,10 +56,14 @@
   }
   .pill-off {
     @apply opacity-80;
-    background-color: #012169 !important; /* union-blue-900 — unselected */
+    background-color: var(
+      --color-text-heading
+    ) !important; /* union-blue-900 — unselected */
   }
   .pill-off:hover {
-    background-color: #162d78 !important; /* union-blue-700 — unselected hover */
-    color: #ffffff !important;
+    background-color: var(
+      --color-bg-header
+    ) !important; /* union-blue-700 — unselected hover */
+    color: var(--color-pill-text) !important;
   }
 </style>

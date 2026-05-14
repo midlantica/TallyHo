@@ -4,10 +4,10 @@
 
 /* ── Colour vars — alias the Tailwind palette tokens ─────────────────────── */
 :root {
-  --raf-red: var(--color-union-red-500); /* #cf142b — exact flag red */
-  --raf-white: #ffffff;
-  --raf-blue: var(--color-union-blue-900); /* #012169 — exact flag blue */
-  --raf-yellow: #ffd700;
+  --raf-red: var(--color-union-red-500); /* exact flag red */
+  --raf-white: oklch(100% 0 0);
+  --raf-blue: var(--color-union-blue-900); /* exact flag blue */
+  --raf-yellow: oklch(85% 0.17 95); /* gold yellow */
 }
 
 .raf-roundel {

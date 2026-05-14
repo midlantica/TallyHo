@@ -198,7 +198,7 @@ export const useShareImageGenerator = () => {
     ctx.drawImage(img, x, y, scaledWidth, scaledHeight)
 
     if (title) {
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.7)'
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.7)' // canvas 2D API: oklch not supported here
       ctx.fillRect(0, canvas.height - 100, canvas.width, 100)
 
       ctx.fillStyle = '#ffffff'

@@ -40,20 +40,20 @@
 <style scoped>
   /* Dark mode (default): dark charcoal X at rest */
   .close-button {
-    color: hsl(0 0% 18% / 1) !important;
+    color: oklch(18% 0 0) !important;
   }
 
   .close-button:hover {
-    color: hsl(0 0% 5% / 1) !important;
+    color: oklch(5% 0 0) !important;
   }
 
   /* Light mode: same dark X, slightly deeper on hover */
   :global([data-theme='light'] .close-button) {
-    color: hsl(0 0% 18% / 1) !important;
+    color: oklch(18% 0 0) !important;
   }
 
   :global([data-theme='light'] .close-button:hover) {
-    color: hsl(0 0% 5% / 1) !important;
+    color: oklch(5% 0 0) !important;
   }
 
   /* The SVG icon inherits color from the button via currentColor */

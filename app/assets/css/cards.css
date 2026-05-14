@@ -7,39 +7,39 @@
 .card {
   position: relative;
   overflow: hidden;
-  background-color: #dce6f5 !important;
+  background-color: var(--color-bg-surface) !important;
   background-image: none !important;
   border: none !important;
 }
 
-/* Card text: charcoal body, union-blue headings, weight 200 */
+/* Card text: always dark on the light powder-blue card surface */
 .card,
 .card *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) {
-  color: #1a1a1a !important;
+  color: var(--uw-900) !important; /* charcoal — readable on light card bg */
   font-weight: 200 !important;
 }
 .card :is(h1, h2, h3, h4, h5, h6) {
-  color: #1f3d8f !important;
+  color: var(--ub-900) !important; /* union-blue-900 — navy headings */
   font-weight: 400 !important;
 }
 
 /* Like button count: always white */
 .card [data-like-button='true'] span,
 [data-like-button='true'] span {
-  color: #ffffff !important;
+  color: oklch(100% 0 0) !important;
 }
 
 /* Light theme: wall item cards are hard white */
 [data-theme='light'] .card {
-  background-color: #ffffff !important;
+  background-color: var(--color-bg-surface) !important;
 }
 
 /* Meme title label: powder-blue by default, hard white in light theme */
 .meme-title-label {
-  background-color: #dce6f5;
+  background-color: var(--color-bg-surface);
 }
 [data-theme='light'] .meme-title-label {
-  background-color: #ffffff !important;
+  background-color: var(--color-bg-surface) !important;
 }
 
 /* Modal cards: shadow (overrides the no-hover rule above via higher specificity) */

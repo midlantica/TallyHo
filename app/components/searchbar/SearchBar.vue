@@ -699,18 +699,18 @@
     opacity: 1;
   }
   [data-theme='light'] #search-input {
-    color: #1a1a1a !important;
+    color: var(--color-text-body) !important;
   }
 
   @keyframes pillFlash {
     0% {
-      background-color: rgba(255, 255, 255, 0.15);
+      background-color: oklch(100% 0 0 / 0.15);
     }
     50% {
-      background-color: rgba(255, 255, 255, 0.45);
+      background-color: oklch(100% 0 0 / 0.45);
     }
     100% {
-      background-color: rgba(255, 255, 255, 0.15);
+      background-color: oklch(100% 0 0 / 0.15);
     }
   }
   .pill-flash {

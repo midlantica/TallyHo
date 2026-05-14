@@ -15,62 +15,93 @@
    Dark:  union-blue-900 bg, union-blue-950 cards, union-red accents
    ============================================================ */
 
+/* ── PALETTE — raw named colour stops (single source of truth) ── */
+:root {
+  --ub-50: oklch(95% 0.02 255); /* union-blue-50  */
+  --ub-100: oklch(88% 0.04 255); /* union-blue-100 */
+  --ub-200: oklch(76% 0.07 255); /* union-blue-200 */
+  --ub-300: oklch(63% 0.1 255); /* union-blue-300 */
+  --ub-400: oklch(51% 0.12 255); /* union-blue-400 */
+  --ub-500: oklch(41% 0.13 255); /* union-blue-500 */
+  --ub-600: oklch(32% 0.13 255); /* union-blue-600 */
+  --ub-700: oklch(25% 0.12 255); /* union-blue-700 */
+  --ub-800: oklch(17% 0.1 255); /* union-blue-800 */
+  --ub-900: oklch(18% 0.14 264); /* union-blue-900 — exact flag #012169 */
+  --ub-950: oklch(9% 0.09 264); /* union-blue-950 */
+
+  --ur-400: oklch(61% 0.18 15); /* union-red-400  */
+  --ur-500: oklch(43% 0.19 22); /* union-red-500 — exact flag #CF142B */
+  --ur-600: oklch(35% 0.17 22); /* union-red-600  */
+
+  --pb-200: oklch(87% 0.05 240); /* powder-blue-200 */
+  --pb-300: oklch(81% 0.07 240); /* powder-blue-300 */
+  --pb-400: oklch(75% 0.08 240); /* powder-blue-400 */
+
+  --uw-0: oklch(100% 0 0); /* pure white      */
+  --uw-50: oklch(97% 0 0); /* union-white-50  */
+  --uw-100: oklch(94% 0 0); /* union-white-100 */
+  --uw-200: oklch(88% 0 0); /* union-white-200 */
+  --uw-400: oklch(68% 0 0); /* union-white-400 */
+  --uw-700: oklch(30% 0 0); /* union-white-700 */
+  --uw-900: oklch(12% 0 0); /* union-white-900 — charcoal */
+}
+
 /* ── DARK THEME (default) ─────────────────────────────────── */
 :root,
 [data-theme='dark'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
-  --color-bg-base: #010f35; /* union-blue-950 — page/body background */
-  --color-bg-surface: #dce6f5; /* powder-blue-200 — lighter cards, like light theme */
-  --color-bg-elevated: #dce6f5; /* powder-blue-200 — modals, popovers, footer, toasts */
-  --color-bg-header: #162d78; /* union-blue-700 — dark header in dark theme */
-  --color-bg-input: #5570bb; /* union-blue-400 — form inputs, lighter than body */
-  --color-bg-overlay: #1f3d8f; /* union-blue-600 — hover overlays */
+  --color-bg-base: var(--ub-950); /* page/body background */
+  --color-bg-surface: var(--pb-200); /* lighter cards */
+  --color-bg-elevated: var(--pb-200); /* modals, popovers, footer, toasts */
+  --color-bg-header: var(--ub-700); /* dark header */
+  --color-bg-input: var(--ub-400); /* form inputs */
+  --color-bg-overlay: var(--ub-600); /* hover overlays */
 
   /* ── Brand / Accent ───────────────────────────────────── */
-  --color-accent: #cf142b; /* union-red-500 — exact flag red, primary CTA */
-  --color-accent-hover: #a80d22; /* union-red-600 — hover */
-  --color-accent-light: #f5475a; /* union-red-400 — highlights */
+  --color-accent: var(--ur-500); /* exact flag red, primary CTA */
+  --color-accent-hover: var(--ur-600); /* hover */
+  --color-accent-light: var(--ur-400); /* highlights */
 
   /* ── Text ─────────────────────────────────────────────── */
-  --color-text-body: #d5ddf0; /* union-blue-100 — light navy tint body copy */
-  --color-text-heading: #adbae1; /* union-blue-200 — headings on dark bg */
-  --color-text-muted: #adbae1; /* union-blue-200 — muted secondary text */
-  --color-logo-byline: #d5ddf0; /* union-blue-100 — logo byline */
-  --color-logo-npc-grey: #8a8a8a;
-  --color-search-bg: #a8c4e8; /* pale sky-blue — search input background, clearly lighter than pills */
-  --color-search-text: #010f35; /* union-blue-950 — search input text & icons */
-  --color-pill-bg: #5570bb; /* union-blue-400 — search token pill background */
-  --color-pill-bg-hover: #1f3d8f; /* union-blue-600 — pill hover / selected state */
-  --color-pill-text: #ffffff; /* white — pill text */
+  --color-text-body: var(--ub-100); /* light navy tint body copy */
+  --color-text-heading: var(--ub-200); /* headings on dark bg */
+  --color-text-muted: var(--ub-200); /* muted secondary text */
+  --color-logo-byline: var(--ub-100); /* logo byline */
+  --color-logo-npc-grey: oklch(57% 0 0);
+  --color-search-bg: var(--pb-300); /* pale sky-blue — search input */
+  --color-search-text: var(--ub-950); /* search input text & icons */
+  --color-pill-bg: var(--ub-400); /* search token pill background */
+  --color-pill-bg-hover: var(--ub-600); /* pill hover / selected state */
+  --color-pill-text: var(--uw-0); /* white — pill text */
   --color-pill-font-weight: 100;
-  --color-text-subtle: #f5475a; /* union-red-400 — de-emphasized / tertiary */
-  --color-text-disabled: #5570bb; /* union-blue-400 — disabled */
-  --color-text-icon: #adbae1; /* union-blue-200 — icons */
+  --color-text-subtle: var(--ur-400); /* de-emphasized / tertiary */
+  --color-text-disabled: var(--ub-400); /* disabled */
+  --color-text-icon: var(--ub-200); /* icons */
 
   /* ── Borders ──────────────────────────────────────────── */
   --color-border: transparent;
-  --color-border-subtle: rgba(173, 186, 225, 0.2); /* union-blue-200 20% */
-  --color-border-hover: rgba(207, 20, 43, 0.6); /* union-red 60% */
-  --color-share-btn-bg: #3c4c77; /* mid-navy — share shelf bg in dark theme */
-  --color-share-shelf-bg: #3c4c77; /* mid-navy — share shelf bg in dark theme */
+  --color-border-subtle: oklch(75% 0.07 255 / 0.2); /* union-blue-200 20% */
+  --color-border-hover: oklch(42% 0.19 15 / 0.6); /* union-red 60% */
+  --color-share-btn-bg: oklch(35% 0.09 255); /* mid-navy */
+  --color-share-shelf-bg: oklch(35% 0.09 255); /* mid-navy */
 
   /* ── Shadows ──────────────────────────────────────────── */
-  --color-shadow-inset: #010f35; /* union-blue-950 */
+  --color-shadow-inset: var(--ub-950);
 
   /* ── Divider ──────────────────────────────────────────── */
-  --color-divider-line: rgba(213, 221, 240, 0.15); /* union-blue-100 15% */
-  --color-divider-arrow: rgba(213, 221, 240, 0.35); /* union-blue-100 35% */
+  --color-divider-line: oklch(88% 0.05 255 / 0.15); /* union-blue-100 15% */
+  --color-divider-arrow: oklch(88% 0.05 255 / 0.35); /* union-blue-100 35% */
 
   /* ── Close Button ─────────────────────────────────────── */
-  --color-close-icon: hsl(0 0% 55% / 1);
-  --color-close-icon-hover: hsl(0 0% 85% / 1);
+  --color-close-icon: oklch(55% 0 0); /* neutral grey */
+  --color-close-icon-hover: oklch(85% 0 0); /* lighter grey on hover */
 
   /* ── Scrollbar ────────────────────────────────────────── */
-  --scrollbar-track-bg: #010f35; /* union-blue-950 */
+  --scrollbar-track-bg: var(--ub-950);
 
   /* ── Legacy aliases (backward compat) ────────────────── */
   --dark: var(--color-bg-base);
-  --medium: #cf142b;
+  --medium: var(--ur-500);
   --light: var(--color-accent-light);
   --accent: var(--color-accent);
 }
@@ -82,67 +113,61 @@
 
 [data-theme='light'] {
   /* ── Base Backgrounds ─────────────────────────────────── */
-  --color-bg-base: #9ab6e6; /* powder-blue-400 — page/body background */
+  --color-bg-base: var(--pb-400); /* powder-blue-400 — page/body background */
   --bg-flag-pattern: url('/Uk_flag.svg');
-  --color-bg-surface: #ffffff; /* hard white — cards, wall items in light theme */
-  --color-bg-elevated: #ffffff; /* hard white — modals, popovers in light theme */
-  --color-bg-header: #f0f0f0; /* union-white-100 — header background in light theme */
-  --color-bg-input: #f8f8f8; /* union-white-50 — form inputs */
-  --color-bg-overlay: #e0e0e0; /* union-white-200 — hover overlays */
+  --color-bg-surface: var(--uw-0); /* hard white — cards, wall items */
+  --color-bg-elevated: var(--uw-0); /* hard white — modals, popovers */
+  --color-bg-header: var(--uw-100); /* union-white-100 — header */
+  --color-bg-input: var(--uw-50); /* union-white-50 — form inputs */
+  --color-bg-overlay: var(--uw-200); /* union-white-200 — hover overlays */
 
   /* ── Brand / Accent ───────────────────────────────────── */
-  --color-accent: #cf142b; /* union-red-500 — exact flag red, primary CTA */
-  --color-accent-hover: #a80d22; /* union-red-600 — hover */
-  --color-accent-light: #f5475a; /* union-red-400 — highlights */
+  --color-accent: var(--ur-500); /* exact flag red, primary CTA */
+  --color-accent-hover: var(--ur-600); /* hover */
+  --color-accent-light: var(--ur-400); /* highlights */
 
   /* ── Text ─────────────────────────────────────────────── */
-  --color-text-body: #1a1a1a; /* union-white-900 — charcoal body copy */
-  --color-text-heading: #012169; /* union-blue-900 — navy headings */
-  --color-logo-byline: #1a1a1a;
-  --color-logo-npc-grey: #b0b0b0;
-  --color-search-bg: #f8f8f8; /* union-white-50 — search input */
-  --color-search-text: #012169; /* union-blue-900 — search input text & icons */
-  --color-pill-bg: #5570bb; /* union-blue-400 — search token pill background */
-  --color-pill-bg-hover: #1f3d8f; /* union-blue-600 — pill hover / selected state */
-  --color-pill-text: #ffffff; /* white — pill text */
+  --color-text-body: var(--uw-900); /* charcoal body copy */
+  --color-text-heading: var(--ub-900); /* navy headings */
+  --color-logo-byline: var(--uw-900);
+  --color-logo-npc-grey: oklch(71% 0 0);
+  --color-search-bg: var(--uw-50); /* union-white-50 — search input */
+  --color-search-text: var(--ub-900); /* search input text & icons */
+  --color-pill-bg: var(--ub-400); /* search token pill background */
+  --color-pill-bg-hover: var(--ub-600); /* pill hover / selected state */
+  --color-pill-text: var(--uw-0); /* white — pill text */
   --color-pill-font-weight: 300;
-  --color-text-muted: #444444; /* union-white-700 — secondary text */
-  --color-text-subtle: #cf142b; /* union-red-500 — tertiary / de-emphasized */
-  --color-text-disabled: #a8a8a8; /* union-white-400 */
-  --color-text-icon: #1a1a1a; /* charcoal — icons */
+  --color-text-muted: var(--uw-700); /* secondary text */
+  --color-text-subtle: var(--ur-500); /* tertiary / de-emphasized */
+  --color-text-disabled: var(--uw-400); /* disabled */
+  --color-text-icon: var(--uw-900); /* charcoal — icons */
 
   /* ── Borders ──────────────────────────────────────────── */
-  --color-border: #e0e0e0; /* union-white-200 — card borders */
-  --color-border-subtle: rgba(1, 33, 105, 0.12); /* union-blue-900 12% */
-  --color-border-hover: #cf142b; /* union-red-500 — card hover border */
-  --color-share-btn-bg: #8595c3; /* muted periwinkle-navy — share shelf bg in light theme */
-  --color-share-shelf-bg: #8595c3; /* muted periwinkle-navy — share shelf bg in light theme */
+  --color-border: var(--uw-200); /* card borders */
+  --color-border-subtle: oklch(25% 0.1 265 / 0.12); /* union-blue-900 12% */
+  --color-border-hover: var(--ur-500); /* card hover border */
+  --color-share-btn-bg: oklch(65% 0.07 255); /* muted periwinkle-navy */
+  --color-share-shelf-bg: oklch(65% 0.07 255); /* muted periwinkle-navy */
 
   /* ── Shadows ──────────────────────────────────────────── */
   --color-shadow-inset: transparent;
 
   /* ── Scrollbar ────────────────────────────────────────── */
-  --scrollbar-track-bg: #e0e0e0; /* union-white-200 */
+  --scrollbar-track-bg: var(--uw-200);
 
   /* ── Divider ──────────────────────────────────────────── */
-  --color-divider-line: rgba(1, 33, 105, 0.1); /* union-blue-900 10% */
-  --color-divider-arrow: rgba(1, 33, 105, 0.2); /* union-blue-900 20% */
+  --color-divider-line: oklch(25% 0.1 265 / 0.1); /* union-blue-900 10% */
+  --color-divider-arrow: oklch(25% 0.1 265 / 0.2); /* union-blue-900 20% */
 
   /* ── Close Button (modal X icon) ─────────────────────── */
-  --color-close-icon: hsl(0 0% 55% / 1);
-  --color-close-icon-hover: hsl(0 0% 15% / 1);
+  --color-close-icon: oklch(55% 0 0); /* neutral grey */
+  --color-close-icon-hover: oklch(15% 0 0); /* near-black on hover */
 
   /* ── Legacy aliases ───────────────────────────────────── */
   --dark: var(--color-bg-base);
   --medium: var(--color-accent);
   --light: var(--color-accent-light);
   --accent: var(--color-accent);
-}
-
-/* ── Root font size — all rem values scale from here ─────── */
-/* Browser default is 16px; 80% = 12.8px (≈ 20% smaller across the board) */
-html {
-  font-size: 12px;
 }
 
 /* Avoid transition flickers during first paint */

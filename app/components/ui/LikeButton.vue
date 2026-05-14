@@ -24,7 +24,7 @@
       >{{ abbreviated }}</span
     >
     <span
-      class="inline-flex items-center justify-center rounded-full transition-all duration-150 [text-shadow:0_1px_1px_rgba(0,0,0,0.6)]"
+      class="inline-flex items-center justify-center rounded-full transition-all duration-150 [text-shadow:0_1px_1px_oklch(0%_0_0_/_0.6)]"
       :class="[
         'h-8',
         isSolid

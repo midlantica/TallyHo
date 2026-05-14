@@ -213,23 +213,23 @@
   [data-theme='light'] .contact-form input,
   [data-theme='light'] .contact-form textarea {
     background-color: #f0efea !important;
-    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.08) !important;
+    box-shadow: inset 0 2px 4px 0 oklch(0% 0 0 / 0.08) !important;
   }
   [data-theme='light'] .contact-form input::placeholder,
   [data-theme='light'] .contact-form textarea::placeholder {
-    color: #1a1a1a !important;
+    color: var(--color-text-body) !important;
     opacity: 0.5;
   }
 
   /* Dark theme: lighter sky-blue inputs with dark navy text */
   [data-theme='dark'] .contact-form input,
   [data-theme='dark'] .contact-form textarea {
-    background-color: #a8c4e8 !important;
-    color: #010f35 !important;
+    background-color: var(--color-search-bg) !important;
+    color: var(--color-search-text) !important;
   }
   [data-theme='dark'] .contact-form input::placeholder,
   [data-theme='dark'] .contact-form textarea::placeholder {
-    color: #010f35 !important;
+    color: var(--color-search-text) !important;
     opacity: 0.5;
   }
 </style>

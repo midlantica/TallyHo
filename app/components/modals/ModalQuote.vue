@@ -203,7 +203,7 @@
     right: 0;
     bottom: -0.95rem; /* requested offset */
     text-align: center; /* stable centering */
-    color: rgba(255, 255, 255, 0.7);
+    color: oklch(100% 0 0 / 0.7);
     animation: cueBlink 900ms ease-in-out 1;
     display: flex;
     align-items: center;
@@ -215,7 +215,7 @@
     bottom: -9.65rem;
   }
   .scroll-cue .chevron {
-    filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.35));
+    filter: drop-shadow(0 1px 0 oklch(0% 0 0 / 0.35));
     opacity: 0.5;
     display: inline-block;
   }

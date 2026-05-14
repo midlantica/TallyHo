@@ -45,21 +45,21 @@
 <style scoped>
   /* Dark mode */
   .social-icon-link--dark {
-    color: #f8fafc; /* slate-50 */
+    color: oklch(98% 0.004 247); /* slate-50 */
     text-decoration: none;
     transition: color 0.15s ease;
   }
   .social-icon-link--dark:hover {
-    color: #6dd3ff; /* union-blue-300 */
+    color: oklch(82% 0.1 220); /* light sky blue */
   }
 
   /* Light mode */
   .social-icon-link--light {
-    color: #1a1a1a; /* charcoal */
+    color: var(--color-text-body);
     text-decoration: none;
     transition: color 0.15s ease;
   }
   .social-icon-link--light:hover {
-    color: #0089cc; /* union-blue-600 */
+    color: oklch(52% 0.13 240); /* mid blue */
   }
 </style>

@@ -12,8 +12,8 @@
   --airmail-angle: -45deg; /* -45deg */
   --airmail-stripe-width: 0.5rem; /* 6px */
   --airmail-bar-height: 0.5rem; /* 6px */
-  --airmail-red: #de001a;
-  --airmail-blue: #0041da;
+  --airmail-red: oklch(42% 0.2 22); /* vivid red */
+  --airmail-blue: oklch(38% 0.18 264); /* vivid blue */
   --airmail-white: transparent;
 }
 

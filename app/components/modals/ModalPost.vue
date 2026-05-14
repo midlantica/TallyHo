@@ -211,7 +211,7 @@
   .post-modal-content :deep(h4),
   .post-modal-content :deep(h5),
   .post-modal-content :deep(h6) {
-    color: #b8e8ff; /* union-blue-200 */
+    color: oklch(88% 0.06 220); /* light sky blue */
     font-weight: 300;
     line-height: 1.3;
     margin-top: 1.75em; /* generous space BEFORE headings */
@@ -269,7 +269,7 @@
   }
 
   .post-modal-content :deep(ul li::marker) {
-    color: #b8e8ff; /* union-blue-200 */
+    color: oklch(88% 0.06 220); /* light sky blue */
   }
 
   /* --- Ordered Lists --- */
@@ -293,7 +293,7 @@
   }
 
   .post-modal-content :deep(ol li::marker) {
-    color: #b8e8ff; /* union-blue-200 */
+    color: oklch(88% 0.06 220); /* light sky blue */
   }
 
   /* --- Blockquotes --- */
@@ -301,8 +301,8 @@
     margin-top: 1em;
     margin-bottom: 1em;
     padding-left: 1em;
-    border-left: 3px solid #b8e8ff;
-    color: #d1d5db;
+    border-left: 3px solid oklch(88% 0.06 220);
+    color: oklch(83% 0.01 255); /* slate-300 */
     line-height: 1.5;
   }
 
@@ -310,7 +310,7 @@
   .post-modal-content :deep(hr) {
     margin-top: 1.5em;
     margin-bottom: 1.5em;
-    border-color: rgba(184, 232, 255, 0.2);
+    border-color: oklch(88% 0.06 220 / 0.2);
   }
 
   /* --- Strong / Bold --- */

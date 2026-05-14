@@ -1,9 +1,6 @@
 <template>
   <div class="mt-20 flex flex-col items-center justify-center gap-3">
-    <h1
-      class="font-300 text-center text-xl"
-      :class="isDark ? 'text-theme-body' : 'text-[#1a1a1a]'"
-    >
+    <h1 class="font-300 text-theme-body text-center text-xl">
       {{ message }}
     </h1>
     <button
@@ -16,8 +13,7 @@
 </template>
 
 <script setup>
-  const props = defineProps({
+  defineProps({
     message: { type: String, default: 'No results found' },
   })
-  const { isDark } = useTheme()
 </script>

@@ -33,19 +33,19 @@
 <style scoped>
   /* Dark mode */
   .nav-menu-link--dark {
-    color: #f8fafc; /* slate-50 */
+    color: oklch(98% 0.004 247); /* slate-50 */
   }
   .nav-menu-link--dark:hover {
-    background-color: #1e293b; /* slate-800 */
-    color: #ffffff;
+    background-color: oklch(26% 0.026 248); /* slate-800 */
+    color: oklch(100% 0 0);
   }
 
   /* Light mode: charcoal text, warm grey hover */
   .nav-menu-link--light {
-    color: #1a1a1a; /* charcoal */
+    color: var(--color-text-body);
   }
   .nav-menu-link--light:hover {
-    background-color: #e5e4de; /* warm grey overlay */
-    color: #1a1a1a;
+    background-color: oklch(91% 0.005 80); /* warm grey overlay */
+    color: var(--color-text-body);
   }
 </style>

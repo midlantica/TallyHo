@@ -18,21 +18,21 @@
   border-radius: 6px;
 }
 *::-webkit-scrollbar-thumb:hover {
-  background-color: #cccccc;
+  background-color: oklch(80% 0 0); /* light grey */
 }
 
 /* Light theme global scrollbar */
 [data-theme='light'] * {
-  scrollbar-color: #012169 #e0e0e0;
+  scrollbar-color: var(--color-text-heading) var(--color-border);
 }
 [data-theme='light'] *::-webkit-scrollbar-track {
-  background: #e0e0e0;
+  background: var(--color-border);
 }
 [data-theme='light'] *::-webkit-scrollbar-thumb {
-  background-color: #012169;
+  background-color: var(--color-text-heading);
 }
 [data-theme='light'] *::-webkit-scrollbar-thumb:hover {
-  background-color: #162d78;
+  background-color: var(--color-bg-header);
 }
 
 /* --- Component-specific scrollbars below --- */
@@ -40,8 +40,8 @@
 /* Custom Scrollbar - Responsive Alignment Fix */
 
 :root {
-  --scrollbar-track: #111827; /* slate-900 base */
-  --scrollbar-track-bg: #111827; /* hard color track */
+  --scrollbar-track: oklch(18% 0.02 248); /* slate-900 base */
+  --scrollbar-track-bg: oklch(18% 0.02 248); /* hard color track */
 }
 
 /* Desktop scrollbar - force stable */
@@ -70,7 +70,7 @@
   }
 
   .scroll-container-stable::-webkit-scrollbar-thumb:hover {
-    background: #cccccc;
+    background: oklch(80% 0 0); /* light grey */
   }
 
   .scroll-container-stable {
@@ -108,13 +108,13 @@
 
 /* Light theme override for .scroll-container-stable */
 [data-theme='light'] .scroll-container-stable::-webkit-scrollbar-thumb {
-  background: #012169; /* union-blue-900 — dark ocean-blue */
+  background: var(--color-text-heading); /* union-blue-900 */
 }
 [data-theme='light'] .scroll-container-stable::-webkit-scrollbar-thumb:hover {
-  background: #162d78; /* union-blue-700 */
+  background: var(--color-bg-header); /* union-blue-700 */
 }
 [data-theme='light'] .scroll-container-stable {
-  scrollbar-color: #012169 var(--scrollbar-track-bg);
+  scrollbar-color: var(--color-text-heading) var(--scrollbar-track-bg);
 }
 
 @media (max-width: 767px) {
@@ -142,13 +142,13 @@
 
   /* Accent thumb separated by border to reveal track behind */
   .modal-scroll-area::-webkit-scrollbar-thumb {
-    background: #5570bb; /* union-blue-400 */
+    background: var(--color-bg-input); /* union-blue-400 */
     border-radius: 999px;
     transition: background 0.25s ease;
   }
 
   .modal-scroll-area::-webkit-scrollbar-thumb:hover {
-    background: #1f3d8f; /* union-blue-600 */
+    background: var(--color-bg-overlay); /* union-blue-600 */
   }
 
   .modal-scroll-area {
@@ -172,7 +172,7 @@
   }
 
   .modal-scroll-area::-webkit-scrollbar-thumb {
-    background: #5570bb; /* union-blue-400 */
+    background: var(--color-bg-input); /* union-blue-400 */
     border-radius: 4px; /* Half of scrollbar width for semicircular ends */
     border: 1px solid var(--scrollbar-track-bg); /* Border creates spacing for rounded ends */
   }
@@ -187,13 +187,13 @@
   /* Firefox scoped styling */
   .modal-scroll-area {
     scrollbar-width: thin; /* or auto */
-    scrollbar-color: #5570bb var(--scrollbar-track-bg); /* union-blue-400 thumb */
+    scrollbar-color: var(--color-bg-input) var(--scrollbar-track-bg); /* union-blue-400 thumb */
   }
 }
 
 @media (max-width: 767px) {
   .modal-scroll-area {
     scrollbar-width: thin; /* Keep visible on mobile for Firefox */
-    scrollbar-color: #5570bb var(--scrollbar-track-bg); /* union-blue-400 thumb */
+    scrollbar-color: var(--color-bg-input) var(--scrollbar-track-bg); /* union-blue-400 thumb */
   }
 }

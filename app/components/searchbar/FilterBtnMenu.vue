@@ -18,7 +18,7 @@
 
     <div
       v-if="open"
-      class="bg-union-blue-950 absolute top-[1.9rem] right-0 z-20 w-fit rounded-lg p-2 shadow-[3px_4px_9px_-2px_rgba(0,0,0,1)] backdrop-blur"
+      class="bg-union-blue-950 absolute top-[1.9rem] right-0 z-20 w-fit rounded-lg p-2 shadow-[3px_4px_9px_-2px_oklch(0%_0_0)] backdrop-blur"
       role="menu"
       :ref="(el) => (panelRef = el)"
       :style="panelStyle"
@@ -216,6 +216,6 @@
 
 <style scoped>
   .text-shadow-sm {
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.9);
+    text-shadow: 0 1px 1px oklch(0% 0 0 / 0.9);
   }
 </style>
